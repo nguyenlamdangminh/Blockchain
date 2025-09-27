@@ -1,0 +1,472 @@
+﻿@* @model ChamCongViewModel
+
+@{
+    ViewBag.Title = "Chấm công theo tháng";
+    var month = Model.Month;
+    var firstDayOfMonth = new DateTime(month.Year, month.Month, 1);
+    int daysInMonth = DateTime.DaysInMonth(month.Year, month.Month);
+    int firstDayOfWeek = (int)firstDayOfMonth.DayOfWeek;
+    var approvedLeaveDates = ViewBag.ApprovedLeaveDates as List<DateOnly> ?? new List<DateOnly>();
+    var existingAttendance = Model.Dates ?? new List<DateOnly>();
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+            .calendar-table th, .calendar-table td {
+                border: 1px solid #dee2e6;
+                text-align: center;
+                padding: 8px;
+                width: 14.28%;
+            }
+
+            .calendar-table th {
+                background-color: #e9ecef;
+            }
+
+        .day {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 40px;
+            position: relative;
+        }
+
+        .day-number {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 18px;
+        }
+
+        .form-check-input {
+            position: absolute;
+            top: 5px;
+            margin: 0;
+        }
+
+        .today {
+            background-color: #fff3cd;
+        }
+
+        .leave-day {
+            background-color: #ffcc80;
+        }
+
+        .attendance-day {
+            background-color: #d4edda;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <h2 class="mb-4">@ViewBag.Title</h2>
+
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <div class="alert alert-danger" role="alert">@ViewBag.ErrorMessage</div>
+        }
+        @if (ViewBag.SuccessMessage != null)
+        {
+            <div class="alert alert-success" role="alert">@ViewBag.SuccessMessage</div>
+        }
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-info" role="alert">@ViewBag.Message</div>
+        }
+
+        @using (Html.BeginForm("ChamCongNV", "Nguoidungs", FormMethod.Post, new { id = "attendanceForm" }))
+        {
+            <input type="hidden" name="actionType" id="actionType" value="" />
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label for="EmployeeId" class="form-label">Nhân viên</label>
+                    <select id="EmployeeId" name="EmployeeId" class="form-select" onchange="document.getElementById('actionType').value='ChangeEmployee'; this.form.submit()">
+                        <option value="">Chọn nhân viên</option>
+                        @foreach (var emp in ViewBag.tennhanvienss as IEnumerable<SelectListItem>)
+                        {
+                            <option value="@emp.Value" selected="@(emp.Selected ? "selected" : null)">@emp.Text</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="monthPicker" class="form-label">Chọn tháng</label>
+                    <input type="month" name="month" value="@month.ToString("yyyy-MM")" class="form-control" id="monthPicker" onchange="document.getElementById('actionType').value='ChangeMonth'; this.form.submit()" />
+                </div>
+            </div>
+
+            <h3 id="attendanceTitle" class="mb-3">Chọn ngày làm việc trong tháng @month.ToString("MM/yyyy")</h3>
+
+            <div class="calendar-container">
+                <table class="calendar-table">
+                    <thead>
+                        <tr>
+                            <th>CN</th>
+                            <th>T2</th>
+                            <th>T3</th>
+                            <th>T4</th>
+                            <th>T5</th>
+                            <th>T6</th>
+                            <th>T7</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @{
+                            int dayCounter = 1;
+                            bool started = false;
+                            for (int i = 0; i < 6 && dayCounter <= daysInMonth; i++)
+                            {
+                                <tr>
+                                    @for (int j = 0; j < 7; j++)
+                                    {
+                                        if (!started && j == firstDayOfWeek)
+                                        {
+                                            started = true;
+                                        }
+
+                                        if (started && dayCounter <= daysInMonth)
+                                        {
+                                            var currentDate = new DateOnly(month.Year, month.Month, dayCounter);
+                                            var isToday = currentDate == DateOnly.FromDateTime(DateTime.Now);
+                                            var isLeave = approvedLeaveDates.Contains(currentDate);
+                                            var isAttendance = existingAttendance.Contains(currentDate);
+                                            var cellClass = isLeave
+                                            ? "leave-day"
+                                            : (isAttendance ? "attendance-day" : (isToday ? "today" : ""));
+                                            <td class="@cellClass">
+                                                <div class="day">
+                                                    <input type="checkbox"
+                                                           class="form-check-input"
+                                                           name="Dates"
+                                                           value="@currentDate.ToString("yyyy-MM-dd")"
+                                                           id="day_@dayCounter"
+                                                    @(isAttendance ? "checked" : "")
+                                                    @(isLeave ? "disabled" : "") />
+                                                    <span class="day-number">@dayCounter</span>
+                                                </div>
+                                            </td>
+                                            dayCounter++;
+                                        }
+                                        else
+                                        {
+                                            <td></td>
+                                        }
+                                    }
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary" id="submitBtn" onclick="document.getElementById('actionType').value='ChamCong'">Chấm công</button>
+                <a asp-action="XemLaiChamCong" class="btn btn-success">Xem lại chấm công</a>
+            </div>
+        }
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('attendanceForm');
+            const monthPicker = document.getElementById('monthPicker');
+            const attendanceTitle = document.getElementById('attendanceTitle');
+            const employeeSelect = document.getElementById('EmployeeId');
+
+            if (monthPicker && attendanceTitle) {
+                monthPicker.addEventListener('change', () => {
+                    const value = monthPicker.value;
+                    if (value) {
+                        const [year, month] = value.split('-');
+                        attendanceTitle.textContent = `Chọn ngày làm việc trong tháng ${month}/${year}`;
+                        document.getElementById('actionType').value = 'ChangeMonth';
+                        form.submit();
+                    }
+                });
+            }
+
+            if (employeeSelect) {
+                employeeSelect.addEventListener('change', () => {
+                    document.getElementById('actionType').value = 'ChangeEmployee';
+                    form.submit();
+                });
+            }
+        });
+    </script>
+</body>
+</html> *@
+
+
+
+@model ChamCongViewModel
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@{
+    ViewBag.Title = "Chấm công theo tháng";
+    var month = Model.Month;
+    var firstDayOfMonth = new DateTime(month.Year, month.Month, 1);
+    int daysInMonth = DateTime.DaysInMonth(month.Year, month.Month);
+    int firstDayOfWeek = (int)firstDayOfMonth.DayOfWeek;
+    var approvedLeaveDates = ViewBag.ApprovedLeaveDates as List<DateOnly> ?? new List<DateOnly>();
+    var existingAttendance = Model.Dates ?? new List<DateOnly>();
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+            .calendar-table th, .calendar-table td {
+                border: 1px solid #dee2e6;
+                text-align: center;
+                padding: 8px;
+                width: 14.28%;
+            }
+
+            .calendar-table th {
+                background-color: #e9ecef;
+            }
+
+        .day {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 40px;
+            position: relative;
+        }
+
+        .day-number {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 18px;
+        }
+
+        .form-check-input {
+            position: absolute;
+            top: 5px;
+            margin: 0;
+        }
+
+        .today {
+            background-color: #fff3cd;
+        }
+
+        .leave-day {
+            background-color: #ffcc80;
+        }
+
+        .attendance-day {
+            background-color: #d4edda;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+</head>
+<br />
+<body>
+    <div class="container mt-4">
+
+        <div class="dashboard-header">
+            <h3>CHẤM CÔNG</h3>
+        </div>
+
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <div class="alert alert-danger" role="alert">@ViewBag.ErrorMessage</div>
+        }
+        // @if (ViewBag.SuccessMessage != null)
+        // {
+        //     <div class="alert alert-success" role="alert">@ViewBag.SuccessMessage</div>
+        // }
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-info" role="alert">@ViewBag.Message</div>
+        }
+
+        @using (Html.BeginForm("ChamCongNV", "Nguoidungs", FormMethod.Post, new { id = "attendanceForm" }))
+        {
+            <input type="hidden" name="actionType" id="actionType" value="" />
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label for="EmployeeId" class="form-label">Nhân viên</label>
+                    <select id="EmployeeId" name="EmployeeId" class="form-select" onchange="document.getElementById('actionType').value='ChangeEmployee'; this.form.submit()">
+                        <option value="">Chọn nhân viên</option>
+                        @foreach (var emp in ViewBag.tennhanvienss as IEnumerable<SelectListItem>)
+                        {
+                            <option value="@emp.Value" selected="@(emp.Selected ? "selected" : null)">@emp.Text</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="monthPicker" class="form-label">Chọn tháng</label>
+                    <input type="month" name="month" value="@month.ToString("yyyy-MM")" class="form-control" id="monthPicker" onchange="document.getElementById('actionType').value='ChangeMonth'; this.form.submit()" />
+                </div>
+            </div>
+
+            <h3 id="attendanceTitle" class="mb-3">Chọn ngày làm việc trong tháng @month.ToString("MM/yyyy")</h3>
+
+            <div class="calendar-container">
+                <table class="calendar-table">
+                    <thead>
+                        <tr>
+                            <th>CN</th>
+                            <th>T2</th>
+                            <th>T3</th>
+                            <th>T4</th>
+                            <th>T5</th>
+                            <th>T6</th>
+                            <th>T7</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @{
+                            int dayCounter = 1;
+                            bool started = false;
+                            for (int i = 0; i < 6 && dayCounter <= daysInMonth; i++)
+                            {
+                                <tr>
+                                    @for (int j = 0; j < 7; j++)
+                                    {
+                                        if (!started && j == firstDayOfWeek)
+                                        {
+                                            started = true;
+                                        }
+
+                                        if (started && dayCounter <= daysInMonth)
+                                        {
+                                            var currentDate = new DateOnly(month.Year, month.Month, dayCounter);
+                                            var isToday = currentDate == DateOnly.FromDateTime(DateTime.Now);
+                                            var isLeave = approvedLeaveDates.Contains(currentDate);
+                                            var isAttendance = existingAttendance.Contains(currentDate);
+                                            var cellClass = isLeave
+                                            ? "leave-day"
+                                            : (isAttendance ? "attendance-day" : (isToday ? "today" : ""));
+                                            <td class="@cellClass">
+                                                <div class="day">
+                                                    <input type="checkbox"
+                                                           class="form-check-input"
+                                                           name="Dates"
+                                                           value="@currentDate.ToString("yyyy-MM-dd")"
+                                                           id="day_@dayCounter"
+                                                    @(isAttendance ? "checked" : "")
+                                                    @(isLeave ? "disabled" : "") />
+                                                    <span class="day-number">@dayCounter</span>
+                                                </div>
+                                            </td>
+                                            dayCounter++;
+                                        }
+                                        else
+                                        {
+                                            <td></td>
+                                        }
+                                    }
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary" id="submitBtn" onclick="document.getElementById('actionType').value='ChamCong'">Chấm công</button>
+                <a asp-action="XemLaiChamCong" class="btn btn-success">Xem lại chấm công</a>
+            </div>
+        }
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('attendanceForm');
+            const monthPicker = document.getElementById('monthPicker');
+            const attendanceTitle = document.getElementById('attendanceTitle');
+            const employeeSelect = document.getElementById('EmployeeId');
+
+            if (monthPicker && attendanceTitle) {
+                monthPicker.addEventListener('change', () => {
+                    const value = monthPicker.value;
+                    if (value) {
+                        const [year, month] = value.split('-');
+                        attendanceTitle.textContent = `Chọn ngày làm việc trong tháng ${month}/${year}`;
+                        document.getElementById('actionType').value = 'ChangeMonth';
+                        form.submit();
+                    }
+                });
+            }
+
+            if (employeeSelect) {
+                employeeSelect.addEventListener('change', () => {
+                    document.getElementById('actionType').value = 'ChangeEmployee';
+                    form.submit();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

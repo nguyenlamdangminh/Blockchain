@@ -1,0 +1,142 @@
+﻿@{
+    ViewData["Title"] = "Đăng nhập";
+}
+<br />
+@if (TempData["DangKy"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert" id="dangkyAlert">
+        @TempData["DangKy"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+@if (TempData["DNKhachHangTB"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="failAlert">
+        @TempData["DNNguoiDungTB"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+@if (TempData["DangXuatThanhCong"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert" id="dangxuatAlert">
+        @TempData["DangXuatThanhCong"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+@if (TempData["DNNguoiDungTB"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="dntbAlert">
+        @TempData["DNNguoiDungTB"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    // Kiểm tra nếu thông báo thành công tồn tại
+    $(document).ready(function () {
+        // Set timeout để tự động ẩn alert sau 3 giây (3000ms)
+        window.setTimeout(function () {
+            $('.alert').fadeTo(500, 0).slideUp(500, function () {
+                $(this).remove(); // Loại bỏ alert khi đã ẩn
+            });
+        }, 3000); // 3000ms = 3 giây
+    });
+</script>
+
+<script>
+    // Kiểm tra nếu thông báo thành công tồn tại
+    $(document).ready(function () {
+        // Set timeout để tự động ẩn alert sau 3 giây (3000ms)
+        window.setTimeout(function () {
+            $('#dangkyAlert').fadeTo(500, 0).slideUp(500, function () {
+                $(this).remove(); // Loại bỏ alert khi đã ẩn
+            });
+        }, 3000); // 3000ms = 3 giây
+    });
+</script>
+@* <div class="row">
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4">
+        <div class="p-3 shadow">
+            <h3 class="text-center text-info">ĐĂNG NHẬP</h3>
+            <form method="post" asp-action="Login">
+                <input class="form-control" type="text" name="tendn"
+                       placeholder="Tên đăng nhập" required><br>
+                <input class="form-control" type="password" name="matkhau"
+                       placeholder="Mật khẩu" required><br>
+                <div class="d-grid">
+                    <input class="btn btn-info btn-block" type="submit"
+                           value="Đăng nhập">
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="col-sm-4"></div>
+</div> *@
+@if (ViewBag.nguoidung != null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="row">
+        <div class="col-sm-4"></div>
+        <div class="col-sm-4">
+            <div class="p-3 shadow" style="border-radius: 10px; background-color: #fff;">
+                <h3 class="text-center" style="color: #003087; font-weight: bold;">ĐĂNG NHẬP</h3>
+                <form method="post" asp-action="Login">
+                    <input class="form-control" type="text" name="tendn"
+                           placeholder="Tên đăng nhập" required
+                           style="border-color: #003087; margin-bottom: 15px;"><br>
+                    <div class="position-relative">
+                        <input class="form-control" type="password" name="matkhau" id="matkhau"
+                               placeholder="Mật khẩu" required
+                               style="border-color: #003087; margin-bottom: 15px; padding-right: 40px;">
+                        <span class="position-absolute"
+                              style="right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer;"
+                              onclick="togglePassword()">
+                            <i id="eyeIcon" class="fa fa-eye" style="color: #003087;"></i>
+                        </span>
+                    </div>
+                    <div class="d-grid">
+                        <input class="btn btn-block" type="submit"
+                               value="Đăng nhập"
+                               style="background-color: #003087; color: #fff; font-weight: bold;">
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-sm-4"></div>
+    </div>
+</body>
+<script>
+    function togglePassword() {
+        var passwordField = document.getElementById("matkhau");
+        var eyeIcon = document.getElementById("eyeIcon");
+        if (passwordField.type === "password") {
+            passwordField.type = "text";
+            eyeIcon.classList.remove("fa-eye");
+            eyeIcon.classList.add("fa-eye-slash");
+        } else {
+            passwordField.type = "password";
+            eyeIcon.classList.remove("fa-eye-slash");
+            eyeIcon.classList.add("fa-eye");
+        }
+    }
+</script>

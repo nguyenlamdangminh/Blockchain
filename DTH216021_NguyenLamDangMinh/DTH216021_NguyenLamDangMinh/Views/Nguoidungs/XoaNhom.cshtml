@@ -1,0 +1,103 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Nhom
+
+@{
+    ViewData["Title"] = "Xóa Nhóm";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        .card {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .card-header {
+            padding: 15px 20px;
+        }
+
+        .btn-lg {
+            padding: 10px 20px;
+        }
+
+        .list-unstyled li {
+            margin-bottom: 5px;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-header bg-danger text-white dashboard-header">
+            <h3 class="mb-0">XÓA NHÓM</h3>
+        </div>
+        <div class="card-body">
+            <h4 class="text-danger">Bạn có chắc chắn muốn xóa nhóm này?</h4>
+            <dl class="row text-black">
+                <dt class="col-sm-3 fw-bold">Mô tả:</dt>
+                <dd class="col-sm-9">@Model.MoTa</dd>
+
+                <dt class="col-sm-3 fw-bold">Thành viên:</dt>
+                <dd class="col-sm-9">
+                    @if (Model.IdnhanViens != null && Model.IdnhanViens.Any())
+                    {
+                        <ul class="list-unstyled">
+                            @foreach (var nhanvien in Model.IdnhanViens)
+                            {
+                                <li>@nhanvien.HoTen</li>
+                            }
+                        </ul>
+                    }
+                    else
+                    {
+                        <span>Chưa có thành viên</span>
+                    }
+                </dd>
+            </dl>
+
+            <div class="mt-4">
+                <form asp-action="XoaNhom" class="d-inline">
+                    <input type="hidden" asp-for="Id" />
+                    <input type="submit" value="Xóa" class="btn btn-danger btn-lg px-4" onclick="return confirm('Bạn chắc chắn muốn xóa?');" />
+                </form>
+                <a asp-action="XemNhom" class="btn btn-secondary btn-lg px-4 ms-2">Quay lại</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Có thể thêm logic JavaScript nếu cần
+    </script>
+}

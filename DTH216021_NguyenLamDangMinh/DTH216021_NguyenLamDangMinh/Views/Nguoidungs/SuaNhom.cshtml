@@ -1,0 +1,106 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.NhomViewModel
+
+@{
+    ViewData["Title"] = "Sửa Nhóm";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-header bg-warning text-white">
+            <h3 class="mb-0">Sửa Nhóm</h3>
+        </div>
+        <div class="card-body">
+            <form asp-action="SuaNhom" method="post">
+                <input type="hidden" asp-for="Id" /> <!-- Giữ Id để xác định nhóm cần sửa -->
+
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="form-group mb-3">
+                            <label asp-for="MoTa" class="form-label fw-bold">Mô tả</label>
+                            <input asp-for="MoTa" class="form-control rounded" placeholder="Nhập mô tả nhóm" />
+                            <span asp-validation-for="MoTa" class="text-danger"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="form-group mb-4">
+                            <label class="form-label fw-bold">Thành viên</label>
+                            <select asp-for="SelectedNhanVienIds"
+                                    asp-items="ViewBag.IdNhanVien"
+                                    class="form-control select2"
+                                    multiple="multiple"></select>
+                            <span asp-validation-for="SelectedNhanVienIds" class="text-danger"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-end">
+                    <button type="submit" class="btn btn-warning btn-lg">
+                        <i class="fas fa-save me-2"></i>Lưu Thay Đổi
+                    </button>
+                    <a asp-action="XemNhom" class="btn btn-secondary btn-lg ms-2">
+                        <i class="fas fa-arrow-left me-2"></i>Quay Lại
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <style>
+        .card {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .card-header {
+            padding: 15px 20px;
+        }
+        .form-label {
+            color: #333;
+        }
+        .form-control {
+            border-radius: 5px;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .select2-container {
+            width: 100% !important;
+        }
+        .select2-selection--multiple {
+            min-height: 38px !important;
+            border-radius: 5px !important;
+        }
+        .btn-lg {
+            padding: 10px 20px;
+        }
+    </style>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('.select2').select2({
+                placeholder: "Chọn thành viên",
+                allowClear: true,
+                theme: "default"
+            });
+        });
+    </script>
+}

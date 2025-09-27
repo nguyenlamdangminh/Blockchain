@@ -1,0 +1,425 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\DTH216021_NguyenLamDangMinh.bundle.scp.css",
+      "PackagePath": "staticwebassets\\DTH216021_NguyenLamDangMinh.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\css\\app.css.map",
+      "PackagePath": "staticwebassets\\css\\app.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\css\\giaodien.css",
+      "PackagePath": "staticwebassets\\css\\giaodien.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\fonts\\.gitkeep",
+      "PackagePath": "staticwebassets\\fonts\\.gitkeep"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\00f1566f-ba5c-4e7c-94a7-a94fb7d8bc8f_48 (4).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\00f1566f-ba5c-4e7c-94a7-a94fb7d8bc8f_48 (4).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\011a0313-3720-4ff2-8d12-4426073e453c_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\011a0313-3720-4ff2-8d12-4426073e453c_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\166bda77-8e92-45b7-80dc-4e085954576f_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\166bda77-8e92-45b7-80dc-4e085954576f_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\2d917729-3299-4634-b94a-50e6a61f6bd4_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\2d917729-3299-4634-b94a-50e6a61f6bd4_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\3245c563-6fec-4106-97f3-35f5f83f534e_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\3245c563-6fec-4106-97f3-35f5f83f534e_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\3a620337-ca12-4acd-b8d2-7f35cb74cfca_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\3a620337-ca12-4acd-b8d2-7f35cb74cfca_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\40da90b8-e0f3-4143-a83d-507019b81aee_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\40da90b8-e0f3-4143-a83d-507019b81aee_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\41275725-e607-4331-a7de-65817346bb20_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\41275725-e607-4331-a7de-65817346bb20_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\42906bfb-73b7-4ebb-a715-955a55ac1296_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\42906bfb-73b7-4ebb-a715-955a55ac1296_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\48 (4).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\48 (4).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\4dfb3550-77ca-455c-97b7-8382bfeee2a3_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\4dfb3550-77ca-455c-97b7-8382bfeee2a3_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\53e86f74-a462-46fa-9b61-37199e906262_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\53e86f74-a462-46fa-9b61-37199e906262_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\5401361a-f48b-497c-b9a9-3e0e815d7de6_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\5401361a-f48b-497c-b9a9-3e0e815d7de6_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\59784d32-ed78-409b-b153-776336f05d2b_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\59784d32-ed78-409b-b153-776336f05d2b_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\66a7023f-bc22-48c6-b880-6497eea25387_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\66a7023f-bc22-48c6-b880-6497eea25387_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\7a509766-b348-4aa1-a4bd-197454eb1a8b_48 (4).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\7a509766-b348-4aa1-a4bd-197454eb1a8b_48 (4).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\83f636b4-7923-4409-aaad-505570dc4af1_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\83f636b4-7923-4409-aaad-505570dc4af1_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\87b24882-e6ef-4814-b462-c9c8f0a474b5_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\87b24882-e6ef-4814-b462-c9c8f0a474b5_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\900423c8-7201-41de-b779-8770be86b4ee_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\900423c8-7201-41de-b779-8770be86b4ee_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\9850e8e7-8974-48b4-8ad6-25a8ca34751d_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\9850e8e7-8974-48b4-8ad6-25a8ca34751d_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\9fd0b208-1cf0-422e-97d8-8041d010a292_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\9fd0b208-1cf0-422e-97d8-8041d010a292_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\aa246f0b-a9b3-46cb-8202-bc83568f3e19_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\aa246f0b-a9b3-46cb-8202-bc83568f3e19_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\b8cd58eb-aa26-407e-83a3-25e766e6ad34_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\b8cd58eb-aa26-407e-83a3-25e766e6ad34_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\bddbaa70-4912-4b2d-b5cf-3cbedb07142e_48 (4).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\bddbaa70-4912-4b2d-b5cf-3cbedb07142e_48 (4).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\c9075adb-8fe1-4dba-a1d8-1f4b30174857_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\c9075adb-8fe1-4dba-a1d8-1f4b30174857_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\c9b3cd7d-6ead-4b0a-b073-6d481b8b5257_22 (1).jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\c9b3cd7d-6ead-4b0a-b073-6d481b8b5257_22 (1).jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\cbb27d47-6617-46e4-a0cc-216255709918_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\cbb27d47-6617-46e4-a0cc-216255709918_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\cf588e14-056b-4a36-9d10-6b26714eb6db_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\cf588e14-056b-4a36-9d10-6b26714eb6db_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\anhthe\\f6391fd3-df7e-4622-a4f5-c2032d4d96e7_48 (4) copy.jpg",
+      "PackagePath": "staticwebassets\\images\\anhthe\\f6391fd3-df7e-4622-a4f5-c2032d4d96e7_48 (4) copy.jpg"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\images\\logo\\logo-mobifone.png",
+      "PackagePath": "staticwebassets\\images\\logo\\logo-mobifone.png"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\js\\app.js",
+      "PackagePath": "staticwebassets\\js\\app.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\js\\app.js.LICENSE.txt",
+      "PackagePath": "staticwebassets\\js\\app.js.LICENSE.txt"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\js\\app.js.map",
+      "PackagePath": "staticwebassets\\js\\app.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\blockchain\\DTH216021_NguyenLamDangMinh\\DTH216021_NguyenLamDangMinh\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DTH216021_NguyenLamDangMinh.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DTH216021_NguyenLamDangMinh.props",
+      "PackagePath": "build\\DTH216021_NguyenLamDangMinh.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DTH216021_NguyenLamDangMinh.props",
+      "PackagePath": "buildMultiTargeting\\DTH216021_NguyenLamDangMinh.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DTH216021_NguyenLamDangMinh.props",
+      "PackagePath": "buildTransitive\\DTH216021_NguyenLamDangMinh.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

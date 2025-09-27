@@ -1,0 +1,314 @@
+﻿@model IEnumerable<DTH216021_NguyenLamDangMinh.Models.Hopdonglaodong>
+
+@{
+    ViewData["Title"] = "Tìm Kiếm Hợp Đồng Lao Động";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+
+        .pagination a {
+            padding: 8px 16px;
+            text-decoration: none;
+        }
+
+            .pagination a.active {
+                background-color: #4CAF50;
+                color: white;
+            }
+
+        .search-form {
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .input-group-text {
+            background-color: #e9ecef;
+            border-right: none;
+        }
+
+        .form-control {
+            border-left: none;
+            transition: border-color 0.3s ease;
+        }
+
+            .form-control:focus {
+                box-shadow: none;
+                border-color: #007bff;
+            }
+
+        .btn-primary {
+            padding: 8px 16px;
+            transition: transform 0.2s ease;
+        }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>QUẢN LÝ HỢP ĐỒNG LAO ĐỘNG</h3>
+    </div>
+
+    <!-- Thanh tìm kiếm và bộ lọc -->
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <div class="d-flex align-items-center">
+                <form asp-action="TimKiemHDLD" method="get" class="input-group" style="flex: 1; margin-right: 15px;">
+                    <input type="text" name="TuKhoa" class="form-control" placeholder="Nhập từ khóa..." value="@ViewBag.SearchString" />
+                    <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+                </form>
+                <a class="btn btn-primary" asp-action="ThemHDLD">+ Thêm</a>
+            </div>
+            <p class="text-muted mt-2 mb-3">Tổng số hợp đồng lao động: @ViewBag.sohdld</p>
+        </div>
+        <div class="col-12">
+            <form asp-action="TimKiemHDLD" method="get" class="search-form">
+                <div class="row g-3 align-items-center">
+                    <!-- Nhóm Ngày bắt đầu -->
+                    <div class="col-md-5">
+                        <div class="input-group">
+                            <span class="input-group-text">Ngày bắt đầu</span>
+                            <input type="date" name="NgayBD"
+                                   class="form-control"
+                                   value="@ViewBag.NgayBD">
+                        </div>
+                    </div>
+
+                    <!-- Nhóm Ngày kết thúc -->
+                    <div class="col-md-5">
+                        <div class="input-group">
+                            <span class="input-group-text">Ngày kết thúc</span>
+                            <input type="date" name="NgayKT"
+                                   class="form-control"
+                                   value="@ViewBag.NgayKT">
+                        </div>
+                    </div>
+
+                    <!-- Nút tìm kiếm -->
+                    <div class="col-md-2">
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            <i class="bi bi-search me-2"></i>Tìm kiếm
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <!-- Hàng 2: Hai bộ lọc select -->
+        <div class="col-md-12">
+            <div class="row">
+                <!-- Bộ lọc trạng thái -->
+                <div class="col-md-6">
+                    <form asp-action="LocHDLDTheoTT" method="get">
+                        <label>Lọc theo trạng thái:</label>
+                        <select name="trangThaiFilter" class="form-control" onchange="this.form.submit()">
+                            <option value="">------- Lọc theo trạng thái -------</option>
+                            <option value="1" selected="@(ViewBag.TrangThaiFilter == 1)">Đang hiệu lực</option>
+                            <option value="2" selected="@(ViewBag.TrangThaiFilter == 2)">Sắp đáo hạn</option>
+                            <option value="0" selected="@(ViewBag.TrangThaiFilter == 0)">Đã hết hạn</option>
+                        </select>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Thông tin kết quả -->
+            @if (!string.IsNullOrEmpty(ViewBag.tukhoa))
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm cho từ khóa: <strong class="text-primary">@ViewBag.tukhoa</strong> (Tìm thấy <strong class="text-primary">@ViewBag.sotukhoa</strong> hợp đồng lao động)</p>
+            }
+            @if (!string.IsNullOrEmpty(ViewBag.TrangThaiFilter))
+            {
+                @if (ViewBag.TrangThaiFilter == 1)
+                {
+                    <p class="text-muted">Kết quả lọc theo trạng thái: <strong class="text-primary">Đang hiệu lực</strong> (Tìm thấy <strong class="text-primary">@ViewBag.danghieuluc</strong> hợp đồng lao động)</p>
+                }
+                @if (ViewBag.TrangThaiFilter == 2)
+                {
+                    <p class="text-muted">Kết quả lọc theo trạng thái: <strong class="text-primary">Sắp đáo hạn</strong> (Tìm thấy <strong class="text-primary">@ViewBag.sapdaohan</strong> hợp đồng lao động)</p>
+                }
+                @if (ViewBag.TrangThaiFilter == 0)
+                {
+                    <p class="text-muted">Kết quả lọc theo trạng thái: <strong class="text-primary">Đã hết hạn</strong> (Tìm thấy <strong class="text-primary">@ViewBag.dahethan</strong> hợp đồng lao động)</p>
+                }
+            }
+
+            @if (ViewBag.NgayBD != null)
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm theo ngày bắt đầu: <strong class="text-primary">@ViewBag.NgayBD</strong> (Tìm thấy <strong class="text-primary">@Model.Count()</strong> hợp đồng)</p>
+            }
+            @if (ViewBag.NgayKT != null)
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm theo ngày kết thúc: <strong class="text-primary">@ViewBag.NgayKT</strong> (Tìm thấy <strong class="text-primary">@Model.Count()</strong> hợp đồng)</p>
+            }
+            <a asp-action="XemHDLD" class="text-muted mt-2 d-block text-danger">Tất cả hợp đồng lao động</a>
+        </div>
+        <div class="col-md-12">
+            <div class="row">
+                <div class="container mt-4">
+                    <!-- Phần 1: Nút Xuất tất cả Excel -->
+                    <div class="d-flex justify-content-center mb-4">
+                        <a asp-action="XemHDLD" class="btn btn-outline-secondary btn-lg" style="min-width: 200px; border-radius: 8px;">
+                            <i class="fas fa-users me-2"></i> Tất cả hợp đồng lao động
+                        </a>&nbsp;&nbsp;
+                        <a asp-action="ExportHDLDExcel" class="btn btn-outline-success btn-lg" style="min-width: 200px; border-radius: 8px;">
+                            <i class="fas fa-file-excel me-2"></i> Xuất file Excel tất cả hợp đồng
+                        </a>
+                    </div>
+
+                    <!-- Phần 2: Form xuất Excel theo phòng ban -->
+                    <div class="card shadow-sm p-4" style="max-width: 450px; margin: 0 auto; border-radius: 10px; background-color: #f9f9f9;">
+                        <form asp-action="ExportHDLDExcelTheoTT" method="get">
+                            <div class="form-group mb-3">
+                                <label class="form-label fw-bold" style="color: #34495e;">Chọn trạng thái:</label>
+                                <select name="trangThai" class="form-select" required
+                                        style="border-radius: 5px; padding: 10px;">
+                                    <option value="">-- Tất cả trạng thái --</option>
+                                    <option value="0">Đã hết hạn</option>
+                                    <option value="1">Đang hiệu lực</option>
+                                    <option value="2">Sắp đáo hạn</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100"
+                                    style="background-color: #2980b9; border: none; border-radius: 8px; padding: 10px;">
+                                <i class="fas fa-download me-2"></i> Xuất file Excel
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng danh sách nhân viên -->
+    <table class="table table-bordered table-hover" style="align-items: center; text-align: center;">
+        <thead class="thead-dark">
+            <tr>
+                <th>@Html.DisplayNameFor(model => model.MaHd)</th>
+                <th>@Html.DisplayNameFor(model => model.NgayVaoLam)</th>
+                <th>@Html.DisplayNameFor(model => model.NgayKetThuc)</th>
+                <th>@Html.DisplayNameFor(model => model.IdnhanVienNavigation)</th>
+                <th>@Html.DisplayNameFor(model => model.TrangThai)</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.MaHd)</td>
+                    <td>@Html.DisplayFor(modelItem => item.NgayVaoLam)</td>
+                    <td>@Html.DisplayFor(modelItem => item.NgayKetThuc)</td>
+                    <th>@Html.DisplayFor(modelItem => item.IdnhanVienNavigation.HoTen)</th>
+                    @if (item.TrangThai == 1)
+                    {
+                        <td class="text-success">Đang hiệu lực</td>
+                    }
+                    @if (item.TrangThai == 2)
+                    {
+                        <td class="text-warning">Sắp đáo hạn</td>
+                    }
+                    @if (item.TrangThai == 0)
+                    {
+                        <td class="text-danger">Đã hết hạn</td>
+                    }
+                    <td>
+                        <a class="btn btn-outline-warning btn-sm" asp-action="SuaHDLD" asp-route-id="@item.Id">Sửa</a>
+                        <a class="btn btn-outline-success btn-sm" asp-action="ChiTietHDLD" asp-route-id="@item.Id">Chi tiết</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+<!-- Phân trang -->
+@{
+    var currentPage = ViewBag.CurrentPage ?? 1;
+    var totalPage = ViewBag.TotalPages ?? 1;
+    var tuKhoa = ViewBag.TuKhoa; // Lấy từ khóa từ ViewBag (đảm bảo controller đã gán giá trị này)
+    var ngayBd = ViewBag.NgayBD; // Lấy từ khóa từ ViewBag (đảm bảo controller đã gán giá trị này)
+    var ngayKt = ViewBag.NgayKT; // Lấy từ khóa từ ViewBag (đảm bảo controller đã gán giá trị này)
+    var pageSize = ViewBag.PageSize ?? 10; // Giá trị mặc định hoặc từ ViewBag
+}
+
+<a asp-action="TongQuan" asp-controller="Nguoidungs" class="btn btn-primary align-content-center" style="float: left;">Quay lại</a>
+<a href="#top" class="btn btn-success align-content-center" style="float: right;">Lên đầu trang</a>
+<div style="text-align: center; display: flex; justify-content: center; margin: 20px 0; gap: 10px;">
+    @if (currentPage > 1)
+    {
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("TimKiemHDLD", new { TuKhoa = tuKhoa, NgayBD = ngayBd, NgayKT = ngayKt, pageNumber = 1, pageSize = pageSize })">
+            <i class="bi bi-chevron-double-left"></i>
+        </a>
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("TimKiemHDLD", new { TuKhoa = tuKhoa, NgayBD = ngayBd, NgayKT = ngayKt, pageNumber = currentPage - 1, pageSize = pageSize })">
+            <i class="bi bi-caret-left-fill"></i>
+        </a>
+    }
+    @for (var i = Math.Max(1, currentPage - 1); i <= Math.Min(totalPage, currentPage + 1); i++)
+    {
+        <a style="color: #007bff; font-size: 18px; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: all 0.3s ease;
+                  @((i == currentPage) ? "font-weight: bold; color: #ffffff; background-color: #007bff;" : "")"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("TimKiemHDLD", new { TuKhoa = tuKhoa, NgayBD = ngayBd, NgayKT = ngayKt, pageNumber = i, pageSize = pageSize })"
+           class="@((i == currentPage) ? "active" : "")">
+            @i
+        </a>
+    }
+    @if (currentPage < totalPage)
+    {
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("TimKiemHDLD", new { TuKhoa = tuKhoa, NgayBD = ngayBd, NgayKT = ngayKt, pageNumber = currentPage + 1, pageSize = pageSize })">
+            <i class="bi bi-caret-right-fill"></i>
+        </a>
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("TimKiemHDLD", new { TuKhoa = tuKhoa, NgayBD = ngayBd, NgayKT = ngayKt, pageNumber = totalPage, pageSize = pageSize })">
+            <i class="bi bi-chevron-double-right"></i>
+        </a>
+    }
+</div>
+
+

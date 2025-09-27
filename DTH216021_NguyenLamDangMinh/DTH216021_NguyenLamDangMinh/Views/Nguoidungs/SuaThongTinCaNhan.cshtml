@@ -1,0 +1,252 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Nhanvien
+
+@{
+    ViewData["Title"] = "Sửa Nhân Viên";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        .card {
+            border-radius: 10px;
+        }
+
+        .form-label {
+            color: #555;
+        }
+
+        .form-control, .form-select {
+            border-radius: 5px;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>SỬA THÔNG TIN CÁ NHÂN</h3>
+    </div>
+    <hr />
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form asp-action="SuaThongTinCaNhan" enctype="multipart/form-data">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        <input type="hidden" asp-for="Id" />
+
+                        <!-- Thông tin cơ bản -->
+                        <h5 class="text-muted mb-3">Thông Tin Cơ Bản</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="MaNv" class="form-label fw-bold"></label>
+                                <input asp-for="MaNv" class="form-control" readonly />
+                                <span asp-validation-for="MaNv" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="HoTen" class="form-label fw-bold"></label>
+                                <input asp-for="HoTen" class="form-control" required />
+                                <span asp-validation-for="HoTen" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NgaySinh" class="form-label fw-bold"></label>
+                                <input asp-for="NgaySinh" class="form-control" type="date" required />
+                                <span asp-validation-for="NgaySinh" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NoiSinh" class="form-label fw-bold"></label>
+                                <input asp-for="NoiSinh" class="form-control" required />
+                                <span asp-validation-for="NoiSinh" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="DienThoaiNv" class="form-label fw-bold"></label>
+                                <input asp-for="DienThoaiNv" class="form-control" required />
+                                <span asp-validation-for="DienThoaiNv" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Email" class="form-label fw-bold"></label>
+                                <input asp-for="Email" class="form-control" type="email" required />
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="HoKhau" class="form-label fw-bold"></label>
+                                <input asp-for="HoKhau" class="form-control" required />
+                                <span asp-validation-for="HoKhau" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="NguyenQuan" class="form-label fw-bold"></label>
+                                <input asp-for="NguyenQuan" class="form-control" required />
+                                <span asp-validation-for="NguyenQuan" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="ThuongTru" class="form-label fw-bold"></label>
+                                <input asp-for="ThuongTru" class="form-control" required />
+                                <span asp-validation-for="ThuongTru" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="TamTru" class="form-label fw-bold"></label>
+                                <input asp-for="TamTru" class="form-control" required />
+                                <span asp-validation-for="TamTru" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Thông tin giấy tờ -->
+                        <h5 class="text-muted mb-3">Thông Tin Giấy Tờ</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Cccd" class="form-label fw-bold"></label>
+                                <input asp-for="Cccd" class="form-control" required />
+                                <span asp-validation-for="Cccd" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NgayCap" class="form-label fw-bold"></label>
+                                <input asp-for="NgayCap" class="form-control" type="date" required />
+                                <span asp-validation-for="NgayCap" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="NoiCap" class="form-label fw-bold"></label>
+                                <input asp-for="NoiCap" class="form-control" required />
+                                <span asp-validation-for="NoiCap" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Hình ảnh -->
+                        <h5 class="text-muted mb-3">Hình Ảnh</h5>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="HinhAnh" class="form-label fw-bold"></label>
+                                <input asp-for="HinhAnh" class="form-control" type="file" required />
+                                <span asp-validation-for="HinhAnh" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                @if (!string.IsNullOrEmpty(Model.HinhAnh))
+                                {
+                                    <img src="~/images/anhthe/@Html.DisplayFor(model => model.HinhAnh)" alt="Ảnh nhân viên" class="img-fluid rounded" style="max-width: 100px;" />
+                                }
+                                else
+                                {
+                                    <p class="text-muted">Chưa có ảnh</p>
+                                }
+                            </div>
+                        </div>
+
+                        <h5 class="text-muted mb-3">Thông Tin Phân Loại</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdgioiTinh" class="form-label fw-bold"></label>
+                                <select asp-for="IdgioiTinh" class="form-select" asp-items="ViewBag.IdgioiTinh"></select>
+                                <span asp-validation-for="IdgioiTinh" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdtrinhDo" class="form-label fw-bold"></label>
+                                <select asp-for="IdtrinhDo" class="form-select" asp-items="ViewBag.IdtrinhDo"></select>
+                                <span asp-validation-for="IdtrinhDo" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IddanToc" class="form-label fw-bold"></label>
+                                <select asp-for="IddanToc" class="form-select" asp-items="ViewBag.IddanToc"></select>
+                                <span asp-validation-for="IddanToc" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdphongBan" class="form-label fw-bold"></label>
+                                <select asp-for="IdphongBan" class="form-select" asp-items="ViewBag.IdphongBan"></select>
+                                <span asp-validation-for="IdphongBan" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdchucVu" class="form-label fw-bold"></label>
+                                <select asp-for="IdchucVu" class="form-select" asp-items="ViewBag.IdchucVu"></select>
+                                <span asp-validation-for="IdchucVu" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdbangCap" class="form-label fw-bold"></label>
+                                <select asp-for="IdbangCap" class="form-select" asp-items="ViewBag.IdbangCap"></select>
+                                <span asp-validation-for="IdbangCap" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdchuyenMon" class="form-label fw-bold"></label>
+                                <select asp-for="IdchuyenMon" class="form-select" asp-items="ViewBag.IdchuyenMon"></select>
+                                <span asp-validation-for="IdchuyenMon" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdquocTich" class="form-label fw-bold"></label>
+                                <select asp-for="IdquocTich" class="form-select" asp-items="ViewBag.IdquocTich"></select>
+                                <span asp-validation-for="IdquocTich" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdtonGiao" class="form-label fw-bold"></label>
+                                <select asp-for="IdtonGiao" class="form-select" asp-items="ViewBag.IdtonGiao"></select>
+                                <span asp-validation-for="IdtonGiao" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdtrangThai" class="form-label fw-bold"></label>
+                                <select asp-for="IdtrangThai" class="form-select" asp-items="ViewBag.IdtrangThai" id="IdtrangThaiSelect" disabled>
+                                </select>
+
+                                <!-- Trường ẩn để gửi giá trị -->
+                                <input type="hidden" id="IdtrangThaiHidden" name="IdtrangThai" value="@Model.IdtrangThai" />
+
+                                <span asp-validation-for="IdtrangThai" class="text-danger"></span>
+
+                                <script>
+                                    // Gửi giá trị của select vào input hidden khi form được submit
+                                    document.addEventListener("DOMContentLoaded", function () {
+                                        var selectElement = document.getElementById("IdtrangThaiSelect");
+                                        var hiddenInput = document.getElementById("IdtrangThaiHidden");
+
+                                        // Lấy giá trị hiện tại của select và gán vào hidden input
+                                        hiddenInput.value = selectElement.value;
+                                    });
+                                </script>
+
+                            </div>
+                        </div>
+
+                        <h5 class="text-muted mb-3">Lương</h5>
+                        <div class="row">
+                            <div class="col-md-12 mb-3">
+                                <label asp-for="LuongCoBan" class="form-label fw-bold"></label>
+                                <input asp-for="LuongCoBan" class="form-control" readonly />
+                                <span asp-validation-for="LuongCoBan" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <!-- Nút hành động -->
+                        <div class="text-center mt-4">
+                            <input type="submit" value="Lưu" class="btn btn-primary btn-lg" />
+                            <a asp-action="ThongTinCaNhan" class="btn btn-secondary btn-lg ms-2" asp-route-id=@ViewBag.nvhientai>Quay lại</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

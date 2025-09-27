@@ -1,0 +1,103 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Chuyenmon
+
+@{
+    ViewData["Title"] = "Chỉnh sửa thông tin chuyên môn";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2 || ViewBag.quyen == 1)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>CHỈNH SỬA</h3>
+    </div>
+    <h4 class="text-muted" style="text-align: center;">Thông tin chuyên môn</h4>
+    <hr />
+
+    <!-- Phần biểu mẫu -->
+    <div class="row justify-content-center">
+        <div class="col-md-4 form-container">
+            <form asp-action="SuaCM" method="post">
+                <!-- Thông báo lỗi xác thực -->
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                <input type="hidden" asp-for="Id" />
+
+                <!-- Tên đăng nhập -->
+                <div class="form-group mb-3 text-black">
+                    <label asp-for="TenCm" class="control-label fw-bold">Tên chuyên môn</label>
+                    <input asp-for="TenCm" class="form-control custom-input" required />
+                    <span asp-validation-for="TenCm" class="text-danger"></span>
+                </div>
+
+                <!-- Nút gửi -->
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary w-100 custom-button">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Liên kết quay lại -->
+    <div class="mt-3 text-center">
+        <a asp-action="XemCM" class="btn btn-secondary custom-back-button">Quay lại danh sách</a>
+    </div>
+</div>
+
+<!-- CSS tùy chỉnh -->
+<style>
+    .page-title {
+        color: #2c3e50;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .form-container {
+        background-color: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .control-label {
+        color: #34495e;
+        margin-bottom: 5px;
+    }
+
+    .custom-input {
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        padding
+    }
+</style>

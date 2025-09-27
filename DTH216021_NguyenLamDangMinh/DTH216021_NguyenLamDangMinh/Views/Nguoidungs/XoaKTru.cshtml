@@ -1,0 +1,176 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.KhoanTruViewModel
+
+@{
+    ViewData["Title"] = "Xóa Khoản Trừ";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<head>
+    <link href="~/css/giaodien.css" rel="stylesheet">
+</head>
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        /* Tùy chỉnh typography */
+        h1 {
+            font-size: calc(1.5rem + 0.5vw); /* Kích thước chữ linh hoạt theo màn hình */
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-size: calc(1rem + 0.3vw); /* Kích thước chữ linh hoạt theo màn hình */
+            line-height: 1.4;
+        }
+
+        /* Tùy chỉnh card */
+        .card {
+            border-radius: 15px;
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-body {
+            padding: calc(1.5rem + 0.5vw); /* Padding linh hoạt theo màn hình */
+        }
+
+        /* Tùy chỉnh dl/dt/dd */
+        dl {
+            display: flex;
+            flex-wrap: wrap; /* Cho phép các cặp dt/dd xuống dòng nếu cần */
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        dt, dd {
+            margin-bottom: 0.75rem;
+            font-size: calc(0.9rem + 0.2vw); /* Kích thước chữ linh hoạt theo màn hình */
+        }
+
+        dt {
+            color: #333;
+        }
+
+        dd {
+            color: #666;
+        }
+
+        /* Tùy chỉnh nút */
+        .btn {
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            padding: calc(0.5rem + 0.1vw) calc(1rem + 0.2vw); /* Padding linh hoạt theo màn hình */
+        }
+
+        .btn-danger {
+            background-color: #dc3545;
+            border-color: #dc3545;
+        }
+
+            .btn-danger:hover {
+                background-color: #c82333;
+                border-color: #bd2130;
+            }
+
+        .btn-outline-secondary {
+            border-color: #6c757d;
+            color: #6c757d;
+        }
+
+            .btn-outline-secondary:hover {
+                background-color: #6c757d;
+                color: #fff;
+            }
+
+        /* Responsive linh hoạt mà không cần */
+        .container {
+            max-width: 100%;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        .row {
+            margin-left: 0;
+            margin-right: 0;
+            width: 100%;
+        }
+
+        .col-4, .col-8 {
+            padding-left: 10px;
+            padding-right: 10px;
+            width: 100%; /* Đảm bảo linh hoạt trên các màn hình nhỏ */
+        }
+
+        .col-4 {
+            max-width: 33.33%; /* Giới hạn tối đa để giữ bố cục */
+        }
+
+        .col-8 {
+            max-width: 66.67%; /* Giới hạn tối đa để giữ bố cục */
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>XÓA KHOẢN TRỪ</h3>
+    </div>
+    <h3 class="text-center mb-5 text-muted">Bạn có chắc chắn muốn xóa khoản trừ này không?</h3>
+
+    <div class="card shadow-sm mx-auto" style="max-width: 90%; width: 600px; border: none;">
+        <div class="card-body text-center">
+            <dl class="row justify-content-center align-items-center">
+                <dt class="col-4 fw-bold text-dark text-center">@Html.DisplayNameFor(model => model.LyDo)</dt>
+                <dd class="col-8 text-secondary text-center">@Html.DisplayFor(model => model.LyDo)</dd>
+
+                <dt class="col-4 fw-bold text-dark text-center">@Html.DisplayNameFor(model => model.SoTienMacDinh)</dt>
+                <dd class="col-8 text-secondary text-center">@Html.DisplayFor(model => model.SoTienMacDinh)</dd>
+
+                <dt class="col-4 fw-bold text-dark text-center">@Html.DisplayNameFor(model => model.NgayTao)</dt>
+                <dd class="col-8 text-secondary text-center">@Html.DisplayFor(model => model.NgayTao)</dd>
+
+                <dt class="col-4 fw-bold text-dark text-center">@Html.DisplayNameFor(model => model.GhiChu)</dt>
+                <dd class="col-8 text-secondary text-center">@Html.DisplayFor(model => model.GhiChu)</dd>
+            </dl>
+
+            <!-- Nút hành động -->
+            <div class="mt-5 d-flex justify-content-center gap-3">
+                <form asp-action="XoaKTru" class="d-inline">
+                    <input type="hidden" asp-for="Id" />
+                    <input type="submit" value="Xóa" class="btn btn-danger px-4 py-2" onclick="return confirm('Bạn chắc chắn muốn xóa?');" />
+                </form>
+                <a asp-action="XemKTru" class="btn btn-outline-secondary px-4 py-2">Quay lại</a>
+            </div>
+        </div>
+    </div>
+</div>

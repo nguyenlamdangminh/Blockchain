@@ -1,0 +1,89 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Nghiphep
+
+@{
+    ViewData["Title"] = "Xóa Nghỉ Phép Cá Nhân";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+<head>
+    <link href="~/css/giaodien.css" rel="stylesheet">
+</head>
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        dt {
+            color: red;
+        }
+
+        dd {
+            margin-bottom: 15px;
+            color: black;
+        }
+
+        .card {
+            border-radius: 10px;
+        }
+
+        .card-body {
+            padding: 30px;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>XÓA NGHỈ PHÉP</h3>
+    </div>
+    <h3 class="text-center mb-4">Bạn có chắc chắn muốn xóa đăng ký nghỉ phép này không?</h3>
+
+    <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+        <div class="card-body text-center">
+            <dl class="row justify-content-center">
+                <dt class="col-5 fw-bold text-end">@Html.DisplayNameFor(model => model.LyDo)</dt>
+                <dd class="col-7 text-start">@Html.DisplayFor(model => model.LyDo)</dd>
+
+                <dt class="col-5 fw-bold text-end">@Html.DisplayNameFor(model => model.NgayNghi)</dt>
+                <dd class="col-7 text-start">@Html.DisplayFor(model => model.NgayNghi)</dd>
+
+                <dt class="col-5 fw-bold text-end">@Html.DisplayNameFor(model => model.NgayXinPhep)</dt>
+                <dd class="col-7 text-start">@Html.DisplayFor(model => model.NgayXinPhep)</dd>
+
+                <dt class="col-5 fw-bold text-end">@Html.DisplayNameFor(model => model.IdnhanVienNavigation)</dt>
+                <dd class="col-7 text-start">@Html.DisplayFor(model => model.IdnhanVienNavigation.HoTen)</dd>
+            </dl>
+
+            <!-- Nút hành động -->
+            <div class="mt-4">
+                <form asp-action="XoaNPCaNhan" class="d-inline">
+                    <input type="hidden" asp-for="Id" />
+                    <input type="submit" value="Xóa" class="btn btn-danger btn-lg px-4" onclick="return confirm('Bạn chắc chắn muốn xóa?');" />
+                </form>
+                <a asp-action="XemNPCaNhan" class="btn btn-secondary btn-lg px-4 ms-2">Quay lại</a>
+            </div>
+        </div>
+    </div>
+</div>

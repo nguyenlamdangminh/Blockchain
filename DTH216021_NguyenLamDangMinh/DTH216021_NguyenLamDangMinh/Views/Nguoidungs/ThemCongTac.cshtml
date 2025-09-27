@@ -1,0 +1,99 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.CongTacViewModel
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Thêm Công Tác Mới</h2>
+
+    <form asp-action="ThemCongTac" method="post" class="card p-4 shadow-sm">
+        <div class="row">
+            <!-- Ngày Bắt Đầu -->
+            <div class="col-md-6 mb-3">
+                <label asp-for="NgayBd" class="form-label fw-bold">Ngày Bắt Đầu</label>
+                <input asp-for="NgayBd" class="form-control" type="date" />
+                <span asp-validation-for="NgayBd" class="text-danger"></span>
+            </div>
+
+            <!-- Ngày Kết Thúc -->
+            <div class="col-md-6 mb-3">
+                <label asp-for="NgayKt" class="form-label fw-bold">Ngày Kết Thúc</label>
+                <input asp-for="NgayKt" class="form-control" type="date" />
+                <span asp-validation-for="NgayKt" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Địa Điểm -->
+        <div class="mb-3">
+            <label asp-for="DiaDiem" class="form-label fw-bold">Địa Điểm</label>
+            <input asp-for="DiaDiem" class="form-control" placeholder="Nhập địa điểm" />
+            <span asp-validation-for="DiaDiem" class="text-danger"></span>
+        </div>
+
+        <!-- Mục Đích -->
+        <div class="mb-3">
+            <label asp-for="MucDich" class="form-label fw-bold">Mục Đích</label>
+            <textarea asp-for="MucDich" class="form-control" rows="3" placeholder="Nhập mục đích công tác"></textarea>
+            <span asp-validation-for="MucDich" class="text-danger"></span>
+        </div>
+
+        <!-- Trạng Thái -->
+        <div class="mb-3">
+            <label asp-for="TrangThai" class="form-label fw-bold">Trạng Thái</label>
+            <select asp-for="TrangThai" class="form-select">
+                <option value="0">Đã Kết Thúc</option>
+                <option value="1" selected>Đang Thực Hiện</option>
+            </select>
+            <span asp-validation-for="TrangThai" class="text-danger"></span>
+        </div>
+
+        <!-- Chọn Nhân Viên (Checkbox) -->
+        <div class="mb-3">
+            <label class="form-label fw-bold text-info">Nhân Viên</label>
+            <div class="row row-cols-2 row-cols-md-3">
+                @foreach (var nhanVien in (List<DTH216021_NguyenLamDangMinh.Models.Nhanvien>)ViewBag.NhanViens)
+                {
+                    <div class="col mb-2 text-black">
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input"
+                                   name="SelectedNhanVienIds"
+                                   value="@nhanVien.Id"
+                                   id="nv_@nhanVien.Id"
+                            @(Model.SelectedNhanVienIds != null && Model.SelectedNhanVienIds.Contains(nhanVien.Id) ? "checked" : "") />
+                            <label class="form-check-label" for="nv_@nhanVien.Id">@nhanVien.HoTen</label>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Chọn Nhóm (Checkbox) -->
+        <div class="mb-3">
+            <label class="form-label fw-bold text-info">Nhóm</label>
+            <div class="row row-cols-2 row-cols-md-3">
+                @foreach (var nhom in (List<DTH216021_NguyenLamDangMinh.Models.Nhom>)ViewBag.Nhoms)
+                {
+                    <div class="col mb-2 text-black">
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input"
+                                   name="SelectedNhomIds"
+                                   value="@nhom.Id"
+                                   id="nhom_@nhom.Id"
+                            @(Model.SelectedNhomIds != null && Model.SelectedNhomIds.Contains(nhom.Id) ? "checked" : "") />
+                            <label class="form-check-label" for="nhom_@nhom.Id">@nhom.MoTa</label>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Nút Submit và Hủy -->
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary px-4">Thêm Công Tác</button>
+            <a asp-action="XemCongTac" class="btn btn-secondary px-4 ms-2">Hủy</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

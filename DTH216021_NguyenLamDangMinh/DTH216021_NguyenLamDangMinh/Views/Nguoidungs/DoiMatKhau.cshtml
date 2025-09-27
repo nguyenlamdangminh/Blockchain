@@ -1,0 +1,136 @@
+﻿@{
+    ViewData["Title"] = "Đổi mật khẩu";
+}
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+<br />
+@if (TempData["SaiMatKhau"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="failAlert">
+        @TempData["SaiMatKhau"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+@if (TempData["TrongMatKhauMoi"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="trongAlert">
+        @TempData["TrongMatKhauMoi"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        // Set timeout để tự động ẩn alert sau 3 giây (3000ms)
+        window.setTimeout(function () {
+            $('.alert').fadeTo(500, 0).slideUp(500, function () {
+                $(this).remove(); // Loại bỏ alert khi đã ẩn
+            });
+        }, 3000); // 3000ms = 3 giây
+    });
+</script>
+@* <div class="row">
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4">
+        <div class="p-3 shadow">
+            <h3 class="text-center text-info">ĐỔI MẬT KHẨU</h3>
+            <form method="post" asp-action="DoiMatKhau">
+                <input name="tendn" class="form-control" type="text" value="@ViewBag.tendn" readonly /><br>
+                <input class="form-control" type="password" name="matkhaucu"
+                       placeholder="Mật khẩu cũ" required><br>
+                <input class="form-control" type="password" name="matkhaumoi"
+                       placeholder="Mật khẩu mới"><br>
+                <div class="d-grid">
+                    <input class="btn btn-info btn-block" type="submit"
+                           value="Đổi mật khẩu">
+                </div>
+                </br>
+                <div class="d-grid">
+                    <a class="btn btn-warning" asp-action="TongQuan">Quay lại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="col-sm-4"></div>
+</div> *@
+<head>
+
+    <!-- Thêm Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <script>
+        function togglePassword(inputId, eyeIconId) {
+            var passwordField = document.getElementById(inputId);
+            var eyeIcon = document.getElementById(eyeIconId);
+            if (passwordField.type === "password") {
+                passwordField.type = "text";
+                eyeIcon.classList.remove("fa-eye");
+                eyeIcon.classList.add("fa-eye-slash");
+            } else {
+                passwordField.type = "password";
+                eyeIcon.classList.remove("fa-eye-slash");
+                eyeIcon.classList.add("fa-eye");
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="row">
+        <div class="col-sm-4"></div>
+        <div class="col-sm-4">
+            <div class="p-3 shadow" style="border-radius: 10px; background-color: #fff;">
+                <h3 class="text-center" style="color: #003087; font-weight: bold;">ĐỔI MẬT KHẨU</h3>
+                <form method="post" asp-action="DoiMatKhau">
+                    <input name="tendn" class="form-control" type="text" value="@ViewBag.tendn" readonly
+                           style="border-color: #003087; margin-bottom: 15px;" /><br>
+
+                    <!-- Mật khẩu cũ với biểu tượng con mắt -->
+                    <div class="position-relative">
+                        <input class="form-control" type="password" name="matkhaucu" id="matkhaucu"
+                               placeholder="Mật khẩu cũ" required
+                               style="border-color: #003087; margin-bottom: 15px; padding-right: 40px;">
+                        <span class="position-absolute"
+                              style="right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer;"
+                              onclick="togglePassword('matkhaucu', 'eyeIconCu')">
+                            <i id="eyeIconCu" class="fa fa-eye" style="color: #003087;"></i>
+                        </span>
+                    </div><br>
+
+                    <!-- Mật khẩu mới với biểu tượng con mắt -->
+                    <div class="position-relative">
+                        <input class="form-control" type="password" name="matkhaumoi" id="matkhaumoi"
+                               placeholder="Mật khẩu mới" required
+                               style="border-color: #003087; margin-bottom: 15px; padding-right: 40px;">
+                        <span class="position-absolute"
+                              style="right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer;"
+                              onclick="togglePassword('matkhaumoi', 'eyeIconMoi')">
+                            <i id="eyeIconMoi" class="fa fa-eye" style="color: #003087;"></i>
+                        </span>
+                    </div><br>
+
+                    <div class="d-grid">
+                        <input class="btn btn-block" type="submit"
+                               value="Đổi mật khẩu"
+                               style="background-color: #003087; color: #fff; font-weight: bold;">
+                    </div><br>
+                    <div class="d-grid">
+                        <a class="btn btn-block" asp-action="TongQuan"
+                           style="background-color: #f5c107; color: #fff; font-weight: bold;">Quay lại</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-sm-4"></div>
+    </div>
+</body>

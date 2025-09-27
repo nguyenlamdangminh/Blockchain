@@ -1,0 +1,94 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.LuongViewModel
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert" id="SuccessMessageAlert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert" id="ErrorMessageAlert">
+        @TempData["ErrorMessage"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+}
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>KẾT QUẢ TÍNH LƯƠNG</h3>
+    </div>
+</div>
+<p>ID Nhân viên: @Model.IdNhanVien</p>
+<p>Mã nhân viên: @Model.MaNhanVien</p>
+<p>Tên nhân viên: @Model.TenNhanVien</p>
+<p>Tháng: @Model.Thang / @Model.Nam</p>
+<p>Số ngày chấm công: @ViewBag.soNgayChamCong</p>
+<p>Số ngày phải làm việc: @ViewBag.soNgayPhaiLamViec</p>
+<p>Lương cơ bản: @Model.LuongCoBan.ToString("N0") VNĐ</p>
+<p>Tổng thu nhập: @Model.TongThuNhap.ToString("N0") VNĐ</p>
+
+<h3>Khen thưởng</h3>
+<ul>
+    @foreach (var kt in Model.DanhSachKhenThuong)
+    {
+        <li>@kt.TenKhenThuong: @kt.SoTien.ToString("N0") VNĐ</li>
+    }
+</ul>
+
+<h3>Phụ cấp</h3>
+<ul>
+    @foreach (var pc in Model.DanhSachPhuCap)
+    {
+        <li>@pc.TenPhuCap: @pc.SoTien.ToString("N0") VNĐ</li>
+    }
+</ul>
+
+<h3>Khoản trừ</h3>
+<ul>
+    @foreach (var kt in Model.DanhSachKhoanTru)
+    {
+        <li>@kt.TenKhoanTru: @kt.SoTien.ToString("N0") VNĐ</li>
+    }
+</ul>
+<a asp-action="NhapThongTinTinhLuong" class="btn btn-primary">Quay lại tính lương</a>

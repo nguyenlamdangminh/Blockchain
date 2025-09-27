@@ -1,0 +1,109 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Phongban
+
+@{
+    ViewData["Title"] = "Chỉnh sửa thông tin phòng ban";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2 || ViewBag.quyen == 1)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        <!-- CSS tùy chỉnh -->
+        .page-title {
+            color: #2c3e50;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-container {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .control-label {
+            color: #34495e;
+            margin-bottom: 5px;
+        }
+
+        .custom-input {
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            padding
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>CHỈNH SỬA</h3>
+    </div>
+    <h4 class="text-muted" style="text-align: center;">Thông tin phòng ban</h4>
+    <hr />
+
+    <!-- Phần biểu mẫu -->
+    <div class="row justify-content-center">
+        <div class="col-md-4 form-container">
+            <form asp-action="SuaPB" method="post">
+                <!-- Thông báo lỗi xác thực -->
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                <input type="hidden" asp-for="Id" />
+
+                <!-- Tên đăng nhập -->
+                <div class="form-group mb-3 text-black">
+                    <label asp-for="TenPb" class="control-label fw-bold">Tên phòng ban</label>
+                    <input asp-for="TenPb" class="form-control custom-input" required />
+                    <span asp-validation-for="TenPb" class="text-danger"></span>
+                </div>
+
+                <!-- Mật khẩu -->
+                <div class="form-group mb-3 text-black">
+                    <label asp-for="DienThoaiPb" class="control-label fw-bold">Điện thoại phòng ban</label>
+                    <input asp-for="DienThoaiPb" class="form-control custom-input" required />
+                    <span asp-validation-for="DienThoaiPb" class="text-danger"></span>
+                </div>
+
+                <!-- Nút gửi -->
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary w-100 custom-button">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Liên kết quay lại -->
+    <div class="mt-3 text-center">
+        <a asp-action="XemPB" class="btn btn-secondary custom-back-button">Quay lại danh sách</a>
+    </div>
+</div>

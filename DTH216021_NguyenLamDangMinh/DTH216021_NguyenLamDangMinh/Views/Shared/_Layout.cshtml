@@ -1,0 +1,475 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Responsive Admin &amp; Dashboard Template based on Bootstrap 5">
+    <meta name="author" content="AdminKit">
+    <meta name="keywords" content="adminkit, bootstrap, bootstrap 5, admin, dashboard, template, responsive, css, sass, html, theme, front-end, ui kit, web">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="shortcut icon" href="img/icons/icon-48x48.png" />
+
+    <link rel="canonical" href="https://demo-basic.adminkit.io/" />
+
+    <title>Trang quản trị</title>
+
+    <link href="~/css/app.css" rel="stylesheet">
+    <link href="~/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .user-avatar {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid #003087; /* Viền xanh MobiFone */
+            vertical-align: middle;
+            transition: transform 0.3s ease;
+        }
+
+            .user-avatar:hover {
+                transform: scale(1.1);
+            }
+
+        .nav-link.dropdown-toggle {
+            display: flex;
+            align-items: center;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+            .nav-link.dropdown-toggle:hover {
+                background: #f5f6fa;
+            }
+
+        .dropdown-menu-end {
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: none;
+        }
+
+        .dropdown-item {
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+            .dropdown-item:hover {
+                background: #eef2f7;
+            }
+    </style>
+    @RenderSection("Styles", required: false)
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav id="sidebar" class="sidebar js-sidebar">
+            <div class="sidebar-content js-simplebar">
+                @* <img src="~/images/logo/logo-mobifone.png" alt="Mobifone Logo" class="align-middle" width="250px"> *@
+
+
+                <div class="d-flex">
+                    <ul class="sidebar-nav">
+                        @if (ViewBag.nguoidung == null)
+                        {
+                            @* <div class="d-flex justify-content-center">
+                        <a asp-action="Login" class="btn btn-outline-light text-warning fw-bold"><i class="bi bi-person"></i>Đăng nhập</a>
+                        </div> *@
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="Login">
+                        <i class="align-middle" data-feather="log-in"></i> <span class="align-middle">Đăng nhập</span>
+                        </a>
+                        </li> *@
+                        }
+                        @if (ViewBag.quyen == 3)
+                        {
+                            @* <div class="d-flex justify-content-center">
+                        <a asp-action="Login" class="btn btn-outline-light text-warning fw-bold"><i class="bi bi-person"></i>Đăng nhập</a>
+                        </div> *@
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="Login">
+                        <i class="align-middle" data-feather="log-in"></i> <span class="align-middle">Đăng nhập</span>
+                        </a>
+                        </li> *@
+                        }
+                        else if (ViewBag.nguoidung != null && ViewBag.quyen == 4)
+                        {
+                            @* <div class="d-flex justify-content-center">
+                        <a asp-action="Signout" class="btn btn-outline-light text-warning fw-bold"><i class="bi bi-person"></i>Đăng xuất</a>
+                        </div> *@
+
+                            @* <div style="text-align: center;">
+                        <img src="~/images/anhthe/@ViewBag.hinhanh" width="75px" alt="User Avatar" style="display: block; margin: 0 auto; border-radius: 10px;" />
+                        </div>
+
+                        <div>
+                        <p style="text-align: center" class="text-warning">@ViewBag.tennguoidung</p>
+                        </div> *@
+
+                            <li class="sidebar-header">Hệ thống</li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="TongQuan">
+                                    <i class="align-middle" data-feather="grid"></i> <span class="align-middle">Tổng quan</span>
+                                </a>
+                            </li>
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="ThongTinCaNhan" asp-route-id=@ViewBag.nvhientai>
+                        <i class="align-middle" data-feather="user"></i> <span class="align-middle">Thông tin cá nhân</span>
+                        </a>
+                        </li> *@
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="Index">
+                                    <i class="align-middle" data-feather="user"></i> <span class="align-middle">Quản lý người dùng</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemDanhSachNV">
+                                    <i class="align-middle" data-feather="list"></i> <span class="align-middle">Danh sách nhân viên</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNV">
+                                    <i class="align-middle" data-feather="file-text"></i> <span class="align-middle">Báo cáo nhân viên</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="ChamCongNV">
+                                    <i class="align-middle" data-feather="clock"></i> <span class="align-middle">Chấm công</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemTatCaChamCong">
+                                    <i class="align-middle" data-feather="table"></i> <span class="align-middle">Bảng chấm công</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNPCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="calendar"></i> <span class="align-middle">Nghỉ phép</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemHDLD">
+                                    <i class="align-middle" data-feather="file"></i> <span class="align-middle">Hợp đồng lao động</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="NhapThongTinTinhLuong">
+                                    <i class="align-middle" data-feather="clipboard"></i> <span class="align-middle">Tính lương</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemTatCaLichSu">
+                                    <i class="align-middle" data-feather="dollar-sign"></i> <span class="align-middle">Xem lương</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="BieuDo">
+                                    <i class="align-middle" data-feather="bar-chart-2"></i> <span class="align-middle">Biểu đồ</span>
+                                </a>
+                            </li>
+                            
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemMaGiaoDich">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Mã giao dịch</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="QuanLyNoiDungKhac">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Khác</span>
+                                </a>
+                            </li>
+                            @* <p class="text-warning" style="font-size: 13px">
+                        Thời gian đăng nhập @ViewBag.CurrentTime
+                        </p> *@
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="DoiMatKhau">
+                        <i class="align-middle" data-feather="lock"></i> <span class="align-middle">Đổi mật khẩu</span>
+                        </a>
+                        </li> *@
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-action="Signout">
+                        <i class="align-middle" data-feather="log-out"></i> <span class="align-middle">Đăng xuất</span>
+                        </a>
+                        </li> *@
+                        }
+
+                        else if (ViewBag.nguoidung != null && ViewBag.quyen == 1)
+                        {
+                            @* <div class="d-flex justify-content-center">
+                        <a asp-action="Signout" class="btn btn-outline-light text-warning fw-bold"><i class="bi bi-person"></i>Đăng xuất</a>
+                        </div> *@
+
+                            @* <div style="text-align: center;">
+                        <img src="~/images/anhthe/@ViewBag.hinhanh" width="75px" alt="User Avatar" style="display: block; margin: 0 auto; border-radius: 10px;" />
+                        </div>
+
+                        <div>
+                        <p style="text-align: center" class="text-warning">@ViewBag.tennguoidung</p>
+                        </div> *@
+
+                            <li class="sidebar-header">Hệ thống</li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="TongQuan">
+                                    <i class="align-middle" data-feather="grid"></i> <span class="align-middle">Tổng quan</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemDanhSachNV">
+                                    <i class="align-middle" data-feather="list"></i> <span class="align-middle">Danh sách nhân viên</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNV">
+                                    <i class="align-middle" data-feather="file-text"></i> <span class="align-middle">Báo cáo nhân viên</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="ChamCongNV">
+                                    <i class="align-middle" data-feather="clock"></i> <span class="align-middle">Chấm công</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemTatCaChamCong">
+                                    <i class="align-middle" data-feather="table"></i> <span class="align-middle">Bảng chấm công</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNPCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="calendar"></i> <span class="align-middle">Nghỉ phép</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemHDLD">
+                                    <i class="align-middle" data-feather="file"></i> <span class="align-middle">Hợp đồng lao động</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="NhapThongTinTinhLuong">
+                                    <i class="align-middle" data-feather="clipboard"></i> <span class="align-middle">Tính lương</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemTatCaLichSu">
+                                    <i class="align-middle" data-feather="dollar-sign"></i> <span class="align-middle">Xem lương</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemMaGiaoDich">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Mã giao dịch</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemMaGiaoDichCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="calendar"></i> <span class="align-middle">Mã giao dịch các nhân</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="BieuDo">
+                                    <i class="align-middle" data-feather="bar-chart-2"></i> <span class="align-middle">Biểu đồ</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemKThuong">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Khen thưởng</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemKTru">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Khoản trừ</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemPC">
+                                    <i class="align-middle" data-feather="sliders"></i> <span class="align-middle">Phụ cấp</span>
+                                </a>
+                            </li>
+                        }
+                        else if (ViewBag.nguoidung != null && ViewBag.quyen == 2)
+                        {
+                            @* <div style="text-align: center;">
+                        <img src="~/images/anhthe/@ViewBag.hinhanh" width="75px" alt="User Avatar" style="display: block; margin: 0 auto; border-radius: 10px;" />
+                        </div>
+
+                        <div>
+                        <p style="text-align: center" class="text-warning">@ViewBag.tennguoidung</p>
+                        </div> *@
+                            <li class="sidebar-header">Hệ thống</li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="TongQuan">
+                                    <i class="align-middle" data-feather="grid"></i> <span class="align-middle">Tổng quan</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNPCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="calendar"></i> <span class="align-middle">Nghỉ phép</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemNhomCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="users"></i> <span class="align-middle">Nhóm</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemCongTacCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="briefcase"></i> <span class="align-middle">Công tác</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemLichSu" asp-route-idNhanVien="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="dollar-sign"></i> <span class="align-middle">Lương</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemHDLDCaNhan" asp-route-idNhanVien="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="file"></i> <span class="align-middle">Hợp đồng lao động</span>
+                                </a>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="XemMaGiaoDichCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                    <i class="align-middle" data-feather="calendar"></i> <span class="align-middle">Mã giao dịch các nhân</span>
+                                </a>
+                            </li>
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-controller="Nguoidungs" asp-action="DoiMatKhau">
+                        <i class="align-middle" data-feather="edit"></i> <span class="align-middle">Đổi mật khẩu</span>
+                        </a>
+                        </li> *@
+                            @* <li class="sidebar-item">
+                        <a class="sidebar-link" style="text-decoration: none;" asp-action="Signout">
+                        <i class="align-middle" data-feather="log-out"></i> <span class="align-middle">Đăng xuất</span>
+                        </a>
+                        </li> *@
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="main">
+            <nav class="navbar navbar-expand navbar-light navbar-bg">
+                <a class="sidebar-toggle js-sidebar-toggle">
+                    <i class="hamburger align-self-center"></i>
+                </a>
+                @if (ViewBag.nguoidung != null)
+                {
+                    <span class="text-dark me-2" style="font-weight: bold;">Thời gian đăng nhập: <strong style="font-weight: bold; color: darkred;">@ViewBag.CurrentTime</strong></span>
+                }
+                @if (ViewBag.nguoidung != null)
+                {
+                    <div class="navbar-collapse collapse">
+                        <ul class="navbar-nav navbar-align">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle d-none d-sm-inline-block" href="#" data-bs-toggle="dropdown">
+                                    @if (ViewBag.quyen != 4)
+                                    {
+                                        <span class="text-dark me-2">Xin chào, <strong style="font-weight: bold; color: blue;">@ViewBag.tennguoidung</strong>!</span>
+                                        <img src="~/images/anhthe/@ViewBag.hinhanh" alt="User Avatar" class="user-avatar me-2">
+                                    }
+                                    <span class="text-dark">Cá nhân</span>
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-end">
+                                    @if (ViewBag.quyen != 4)
+                                    {
+                                        <a class="dropdown-item" asp-controller="Nguoidungs" asp-action="ThongTinCaNhan" asp-route-id="@ViewBag.nvhientai">
+                                            <i class="align-middle me-1 fas fa-user"></i> Thông tin cá nhân
+                                        </a>
+                                        <div class="dropdown-divider"></div>
+                                    }
+                                    <a class="dropdown-item" asp-controller="Nguoidungs" asp-action="DoiMatKhau">
+                                        <i class="align-middle me-1 fas fa-edit"></i> Đổi mật khẩu
+                                    </a>
+                                    <a class="dropdown-item" asp-controller="Nguoidungs" asp-action="Signout">
+                                        <i class="align-middle me-1 fas fa-sign-out-alt"></i> Đăng xuất
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                }
+            </nav>
+            <div class="container">
+                <main role="main" class="pb-3">
+                    @RenderBody()
+                </main>
+                @* <section class="container">
+                <main role="main" class="pb-3">
+                @RenderBody()
+                </main>
+                </section>*@
+            </div>
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row text-muted">
+                        <div class="col-6 text-start">
+                            @*  <p class="mb-0">
+                            <a class="text-muted" href="https://adminkit.io/" target="_blank"><strong>NLDM Shop</strong></a> &copy;
+                            </p> *@
+                        </div>
+                        <div class="col-6 text-end">
+                            <ul class="list-inline">
+                                @* <li class="list-inline-item">
+                                <a class="text-muted" href="https://adminkit.io/" target="_blank">Hỗ trợ</a>
+                                </li> *@
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="~/js/app.js"></script>
+    @RenderSection("Scripts", required: false)
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

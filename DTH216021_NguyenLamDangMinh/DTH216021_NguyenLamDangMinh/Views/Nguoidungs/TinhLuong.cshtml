@@ -1,0 +1,80 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.TinhLuongViewModel
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert" id="ErrorMessageAlert">
+        @TempData["ErrorMessage"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+}
+<h2>Tính lương</h2>
+<form asp-action="TinhLuong" method="post">
+    <input type="hidden" asp-for="IdNhanVien" />
+    <input type="hidden" asp-for="Thang" />
+    <input type="hidden" asp-for="Nam" />
+    <input type="hidden" asp-for="NgayChi" />
+    <input type="hidden" asp-for="LuongCoBan" />
+
+    <div class="form-group">
+        <label>Lương cơ bản</label>
+        <input asp-for="LuongCoBan" class="form-control" readonly />
+    </div>
+
+    <h3>Khen thưởng</h3>
+    @for (int i = 0; i < Model.DanhSachKhenThuong.Count; i++)
+    {
+        <div class="form-check">
+            <input type="checkbox" asp-for="DanhSachKhenThuong[i].IsSelected" class="form-check-input" />
+            <input type="hidden" asp-for="DanhSachKhenThuong[i].IdKhenThuong" />
+            <input type="hidden" asp-for="DanhSachKhenThuong[i].TenKhenThuong" />
+            <input type="hidden" asp-for="DanhSachKhenThuong[i].SoTien" />
+            <label class="form-check-label">
+                @Model.DanhSachKhenThuong[i].TenKhenThuong (@Model.DanhSachKhenThuong[i].SoTien.ToString("N0") VNĐ)
+            </label>
+        </div>
+    }
+
+    <h3>Phụ cấp</h3>
+    @for (int i = 0; i < Model.DanhSachPhuCap.Count; i++)
+    {
+        <div class="form-check">
+            <input type="checkbox" asp-for="DanhSachPhuCap[i].IsSelected" class="form-check-input" />
+            <input type="hidden" asp-for="DanhSachPhuCap[i].IdPhuCap" />
+            <input type="hidden" asp-for="DanhSachPhuCap[i].TenPhuCap" />
+            <input type="hidden" asp-for="DanhSachPhuCap[i].SoTien" />
+            <label class="form-check-label">
+                @Model.DanhSachPhuCap[i].TenPhuCap (@Model.DanhSachPhuCap[i].SoTien.ToString("N0") VNĐ)
+            </label>
+        </div>
+    }
+
+    <h3>Khoản trừ</h3>
+    @for (int i = 0; i < Model.DanhSachKhoanTru.Count; i++)
+    {
+        <div class="form-check">
+            <input type="checkbox" asp-for="DanhSachKhoanTru[i].IsSelected" class="form-check-input" />
+            <input type="hidden" asp-for="DanhSachKhoanTru[i].IdKhoanTru" />
+            <input type="hidden" asp-for="DanhSachKhoanTru[i].TenKhoanTru" />
+            <input type="hidden" asp-for="DanhSachKhoanTru[i].SoTien" />
+            <label class="form-check-label">
+                @Model.DanhSachKhoanTru[i].TenKhoanTru (@Model.DanhSachKhoanTru[i].SoTien.ToString("N0") VNĐ)
+            </label>
+        </div>
+    }
+
+    <button type="submit" class="btn btn-primary mt-3">Tính lương</button>
+</form>

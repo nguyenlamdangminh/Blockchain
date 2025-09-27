@@ -1,0 +1,73 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.CongTacViewModel
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Xóa Công Tác</h2>
+
+    <div class="card p-4 shadow-sm">
+        <h3 class="text-danger text-center mb-4">Bạn có chắc muốn xóa công tác này?</h3>
+
+        <dl class="row text-black">
+            <dt class="col-sm-3 fw-bold">Ngày Bắt Đầu</dt>
+            <dd class="col-sm-9">@(Model.NgayBd.HasValue ? Model.NgayBd.Value.ToDateTime(TimeOnly.MinValue).ToString("dd/MM/yyyy") : "N/A")</dd>
+
+            <dt class="col-sm-3 fw-bold">Ngày Kết Thúc</dt>
+            <dd class="col-sm-9">@(Model.NgayKt.HasValue ? Model.NgayKt.Value.ToDateTime(TimeOnly.MinValue).ToString("dd/MM/yyyy") : "N/A")</dd>
+
+            <dt class="col-sm-3 fw-bold">Địa Điểm</dt>
+            <dd class="col-sm-9">@(Model.DiaDiem ?? "N/A")</dd>
+
+            <dt class="col-sm-3 fw-bold">Mục Đích</dt>
+            <dd class="col-sm-9">@(Model.MucDich ?? "N/A")</dd>
+
+            <dt class="col-sm-3 fw-bold">Trạng Thái</dt>
+            <dd class="col-sm-9">
+                @(Model.TrangThai.HasValue
+    ? (Model.TrangThai.Value == 0 ? "Đã Kết Thúc"
+        : Model.TrangThai.Value == 1 ? "Đang Thực Hiện"
+        : "Không Xác Định")
+    : "N/A")
+            </dd>
+
+            <dt class="col-sm-3 fw-bold">Nhân Viên</dt>
+            <dd class="col-sm-9">
+                @if (Model.NhanViens != null && Model.NhanViens.Any())
+                {
+                    @string.Join(", ", Model.NhanViens.Select(nv => nv.HoTen))
+                }
+                else
+                {
+                    @: Không có
+                }
+            </dd>
+
+            <dt class="col-sm-3 fw-bold">Nhóm</dt>
+            <dd class="col-sm-9">
+                @if (Model.Nhoms != null && Model.Nhoms.Any())
+                {
+                    @string.Join(", ", Model.Nhoms.Select(n => n.MoTa))
+                }
+                else
+                {
+                    @: Không có
+                }
+            </dd>
+        </dl>
+
+        <form asp-action="XoaCongTac" method="post" class="text-center mt-4">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger px-4">Xóa Công Tác</button>
+            <a asp-action="XemCongTac" class="btn btn-secondary px-4 ms-2">Hủy</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Có thể thêm xác nhận JavaScript nếu muốn
+        document.querySelector('form').addEventListener('submit', function(e) {
+            if (!confirm('Bạn có chắc chắn muốn xóa công tác này không?')) {
+                e.preventDefault();
+            }
+        });
+    </script>
+}

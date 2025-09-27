@@ -1,0 +1,112 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Hopdonglaodong
+
+@{
+    ViewData["Title"] = "Thêm Hợp Đồng Lao Động";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<br />
+@if (TempData["ThemHDLDThatBai"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="ThemHDLDThatBaiAlert">
+        @TempData["ThemHDLDThatBai"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    $(document).ready(function () { window.setTimeout(function () { $('.alert').fadeTo(500, 0).slideUp(500, function () { $(this).remove() }) }, 3000) })
+</script>
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<div class="container">
+    <div class="dashboard-header">
+        <h3>THÊM HỢP ĐỒNG LAO ĐỘNG</h3>
+    </div>
+    <h4 class="text-muted">Tạo hợp đồng lao động mới</h4>
+    <hr />
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <form asp-action="AddHopDong" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="MaHd" class="control-label fw-bold">Mã hợp đồng</label>
+                    <input asp-for="MaHd" class="form-control" placeholder="Nhập mã hợp đồng" required />
+                    <span asp-validation-for="MaHd" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="NgayVaoLam" class="control-label fw-bold">Ngày vào làm</label>
+                    <input asp-for="NgayVaoLam" class="form-control" type="date" required />
+                    <span asp-validation-for="NgayVaoLam" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="NgayKetThuc" class="control-label fw-bold">Ngày kết thúc</label>
+                    <input asp-for="NgayKetThuc" class="form-control" type="date" required />
+                    <span asp-validation-for="NgayKetThuc" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="LuongCb" class="control-label fw-bold">Lương cơ bản</label>
+                    <input asp-for="LuongCb" class="form-control" placeholder="Nhập lương cơ bản" required />
+                    <span asp-validation-for="LuongCb" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="IdnhanVien" class="control-label fw-bold">Nhân viên</label>
+                    <select asp-for="IdnhanVien" class="form-control" asp-items="ViewBag.IdnhanVien" required>
+                        <option value="">----------------------------Chọn----------------------------</option>
+                    </select>
+                </div>
+
+                <div class="form-group text-center">
+                    <input type="submit" value="Thêm" class="btn btn-primary px-4" />
+                    <a asp-action="XemHDLD" class="btn btn-secondary px-4 ms-2">Quay lại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,120 @@
+﻿@{
+    ViewData["Title"] = "TrangChu";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2 || ViewBag.quyen == 1)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<br />
+<header class="dashboard-header">
+    <h3>QUẢN LÝ CÁC NỘI DUNG KHÁC</h3>
+</header>
+
+<main class="content">
+    <div class="cards-container">
+        <a class="card blue" asp-action="XemPB" asp-controller="Nguoidungs">PHÒNG BAN</a>
+        <a class="card green" asp-action="XemDT">DÂN TỘC</a>
+        <a class="card purple" asp-action="XemTG">TÔN GIÁO</a>
+        <a class="card red" asp-action="XemBC">BẰNG CẤP</a>
+        <a class="card yellow" asp-action="XemTD">TRÌNH ĐỘ</a>
+        <a class="card orange" asp-action="XemTT">TRẠNG THÁI</a>
+        <a class="card blue" asp-action="XemQT">QUỐC TỊCH</a>
+        <a class="card green" asp-action="XemCM">CHUYÊN MÔN</a>
+        <a class="card purple" asp-action="XemCV">CHỨC VỤ</a>
+        <a class="card red" asp-action="XemGT">GIỚI TÍNH</a>
+        <a class="card yellow" asp-action="XemPC">PHỤ CẤP</a>
+        <a class="card blue" asp-action="XemKThuong">KHEN THƯỞNG</a>
+        <a class="card green" asp-action="XemKTru">KHOẢN TRỪ</a>
+        <a class="card purple" asp-action="XemQuyen">QUYỀN</a>
+    </div>
+</main>
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            border-radius: 12px;
+            text-decoration: none; /* Không gạch chân mặc định */
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            min-height: 100px;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                filter: brightness(110%);
+                text-decoration: none; /* Đảm bảo không gạch chân khi hover */
+            }
+
+            /* Gradient Colors for Cards */
+            .card.blue {
+                background: linear-gradient(45deg, #2980b9, #3498db);
+            }
+
+            .card.green {
+                background: linear-gradient(45deg, #27ae60, #2ecc71);
+            }
+
+            .card.purple {
+                background: linear-gradient(45deg, #8e44ad, #9b59b6);
+            }
+
+            .card.red {
+                background: linear-gradient(45deg, #c0392b, #e74c3c);
+            }
+
+            .card.yellow {
+                background: linear-gradient(45deg, #f1c40f, #f39c12);
+            }
+
+            .card.orange {
+                background: linear-gradient(45deg, #d35400, #e67e22);
+            }
+    </style>
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="~/js/script.js"></script>
+}

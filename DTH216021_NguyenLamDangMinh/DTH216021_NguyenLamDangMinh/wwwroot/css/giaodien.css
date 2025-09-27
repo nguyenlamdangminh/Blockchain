@@ -1,0 +1,15 @@
+﻿
+.card {
+    border-radius: 10px;
+}
+
+dt {
+    color: #555;
+}
+
+dd {
+    margin-bottom: 10px;
+    color: black;
+    font-weight: bold;
+}
+

@@ -1,0 +1,176 @@
+﻿@model LuongViewModel
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            color: white;
+        }
+
+            .dashboard-header h3 {
+                margin: 0;
+                font-size: 28px;
+                font-weight: 600;
+                letter-spacing: 1.2px;
+                text-transform: uppercase;
+            }
+
+        .salary-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .employee-info {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 5px solid #3498db;
+        }
+
+        .salary-details, .list-section {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+            .salary-details:hover, .list-section:hover {
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            }
+
+            .salary-details p {
+                margin: 10px 0;
+                font-size: 16px;
+            }
+
+            .salary-details strong {
+                color: #2c3e50;
+                min-width: 120px;
+                display: inline-block;
+            }
+
+            .list-section h3 {
+                color: #3498db;
+                font-size: 20px;
+                margin-bottom: 15px;
+                border-bottom: 2px solid #eee;
+                padding-bottom: 5px;
+            }
+
+            .list-section ul {
+                list-style: none;
+                padding: 0;
+            }
+
+            .list-section li {
+                padding: 10px 0;
+                border-bottom: 1px solid #f1f1f1;
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .list-section li:last-child {
+                    border-bottom: none;
+                }
+
+        .btn-custom {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+            .btn-custom:hover {
+                background-color: #2c3e50;
+                color: white;
+            }
+    </style>
+}
+
+<div class="salary-container">
+    <div class="dashboard-header">
+        <h3>Chi Tiết Lương</h3>
+    </div>
+
+    <div class="employee-info">
+        <h2 style="margin: 0; font-size: 22px; color: #2c3e50;">
+            @Model.TenNhanVien - Mã NV: @Model.MaNhanVien
+        </h2>
+        <p style="color: #7f8c8d;">Tháng @Model.Thang/@Model.Nam</p>
+    </div>
+
+    <div class="salary-details">
+        <p><strong>Tổng thu nhập:</strong> <span style="color: #27ae60;">@Model.TongThuNhap.ToString("N0") VNĐ</span></p>
+        <p><strong>Ngày chi:</strong> @Model.NgayChi?.ToString("dd/MM/yyyy HH:mm:ss")</p>
+        <p>
+            <strong>Trạng thái:</strong>
+            <span style="color: @(Model.TrangThai == 1 ? "#e74c3c" : "#2ecc71");">
+                @(Model.TrangThai == 1 ? "Chưa duyệt" : "Đã duyệt")
+            </span>
+        </p>
+    </div>
+
+    <div class="list-section">
+        <h3>Danh Sách Khen Thưởng</h3>
+        <ul>
+            @foreach (var khenThuong in Model.DanhSachKhenThuong)
+            {
+                <li>
+                    <span>@khenThuong.TenKhenThuong</span>
+                    <span style="color: #27ae60;">@khenThuong.SoTien.ToString("N0") VNĐ</span>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="list-section">
+        <h3>Danh Sách Phụ Cấp</h3>
+        <ul>
+            @foreach (var phuCap in Model.DanhSachPhuCap)
+            {
+                <li>
+                    <span>@phuCap.TenPhuCap</span>
+                    <span style="color: #27ae60;">@phuCap.SoTien.ToString("N0") VNĐ</span>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="list-section">
+        <h3>Danh Sách Khoản Trừ</h3>
+        <ul>
+            @foreach (var khoanTru in Model.DanhSachKhoanTru)
+            {
+                <li>
+                    <span>@khoanTru.TenKhoanTru</span>
+                    <span style="color: #e74c3c;">-@khoanTru.SoTien.ToString("N0") VNĐ</span>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div style="text-align: center;">
+        <a style="text-decoration: none;" asp-action="XemLichSu" asp-route-idNhanVien="@Model.IdNhanVien" class="btn-custom">Quay Lại</a>
+    </div>
+</div>

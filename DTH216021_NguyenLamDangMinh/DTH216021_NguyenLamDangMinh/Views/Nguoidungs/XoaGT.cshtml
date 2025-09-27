@@ -1,0 +1,113 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Gioitinh
+
+@{
+    ViewData["Title"] = "Xóa Giới Tính";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2 || ViewBag.quyen == 1)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+<head>
+    <link href="~/css/giaodien.css" rel="stylesheet">
+</head>
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+        dt {
+            color: red;
+        }
+
+        dd {
+            margin-bottom: 15px;
+            color: black;
+        }
+
+        .card {
+            border-radius: 10px;
+        }
+
+        .card-body {
+            padding: 30px;
+        }
+
+        /* Tùy chỉnh nút */
+        .btn {
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            padding: calc(0.5rem + 0.1vw) calc(1rem + 0.2vw); /* Padding linh hoạt theo màn hình */
+        }
+
+        .btn-danger {
+            background-color: #dc3545;
+            border-color: #dc3545;
+        }
+
+            .btn-danger:hover {
+                background-color: #c82333;
+                border-color: #bd2130;
+            }
+
+        .btn-secondary {
+            background-color: #6c757d;
+            border-color: #6c757d;
+        }
+
+            .btn-secondary:hover {
+                background-color: #5a6268;
+                border-color: #545b62;
+            }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>XÓA GIỚI TÍNH</h3>
+    </div>
+    <h3 class="text-center mb-4">Bạn có chắc chắn muốn xóa giới tính này không?</h3>
+
+    <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+        <div class="card-body text-center">
+            <dl class="row justify-content-center">
+                <dt class="col-5 fw-bold text-end">@Html.DisplayNameFor(model => model.GioiTinh1)</dt>
+                <dd class="col-7 text-start">@Html.DisplayFor(model => model.GioiTinh1)</dd>
+            </dl>
+
+            <!-- Nút hành động -->
+            <div class="mt-4">
+                <form asp-action="XoaGT" class="d-inline">
+                    <input type="hidden" asp-for="Id" />
+                    <input type="submit" value="Xóa" class="btn btn-danger btn-lg px-4" onclick="return confirm('Bạn chắc chắn muốn xóa?');" />
+                </form>
+                <a asp-action="XemGT" class="btn btn-secondary btn-lg px-4 ms-2">Quay lại</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,135 @@
+﻿@model DTH216021_NguyenLamDangMinh.Models.Hopdonglaodong
+
+@{
+    ViewData["Title"] = "Sửa Hợp Đồng Lao Động";
+}
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/tongquan";
+    </script>
+}
+
+@if (TempData["SuaHDLDThatBai"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert" id="SuaHDLDThatBaiAlert">
+        @TempData["SuaHDLDThatBai"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    $(document).ready(function () { window.setTimeout(function () { $('.alert').fadeTo(500, 0).slideUp(500, function () { $(this).remove() }) }, 3000) })
+</script>
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .card {
+            border-radius: 10px;
+        }
+
+        .form-label {
+            color: #555;
+        }
+
+        .form-control, .form-select {
+            border-radius: 5px;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+    </style>
+}
+
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>SỬA THÔNG TIN HỢP ĐỒNG LAO ĐỘNG</h3>
+    </div>
+    <hr />
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form asp-action="EditHopDong">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        <input type="hidden" asp-for="Id" />
+
+                        <!-- Thông tin hợp đồng -->
+                        <h5 class="text-muted mb-3">Thông Tin Hợp Đồng</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="MaHd" class="form-label fw-bold"></label>
+                                <input asp-for="MaHd" class="form-control" readonly />
+                                <span asp-validation-for="MaHd" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="IdnhanVien" class="form-label fw-bold"></label>
+                                <select asp-for="IdnhanVien" class="form-select" asp-items="ViewBag.IdnhanVien"></select>
+                                <span asp-validation-for="IdnhanVien" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NgayVaoLam" class="form-label fw-bold"></label>
+                                <input asp-for="NgayVaoLam" class="form-control" type="date" required />
+                                <span asp-validation-for="NgayVaoLam" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NgayKetThuc" class="form-label fw-bold"></label>
+                                <input asp-for="NgayKetThuc" class="form-control" type="date" required />
+                                <span asp-validation-for="NgayKetThuc" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="LuongCb" class="form-label fw-bold"></label>
+                                <input asp-for="LuongCb" class="form-control" required />
+                                <span asp-validation-for="LuongCb" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NgayTao" class="form-label fw-bold"></label>
+                                <input asp-for="NgayTao" class="form-control" type="datetime" readonly />
+                                <span asp-validation-for="NgayTao" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Nút hành động -->
+                        <div class="text-center mt-4">
+                            <input type="submit" value="Lưu" class="btn btn-primary btn-lg" />
+                            <a asp-action="XemHDLD" class="btn btn-secondary btn-lg ms-2">Quay lại</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

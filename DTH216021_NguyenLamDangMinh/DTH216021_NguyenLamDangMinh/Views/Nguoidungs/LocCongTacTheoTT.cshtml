@@ -1,0 +1,286 @@
+﻿@model IEnumerable<DTH216021_NguyenLamDangMinh.Models.CongTacViewModel>
+
+@if (ViewBag.nguoidung == null)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+
+@if (ViewBag.quyen == 2)
+{
+    <script>
+        window.location.href = "https://localhost:7183/nguoidungs/login";
+    </script>
+}
+@section Styles {
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .dashboard-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+            .dashboard-header h3 {
+                color: white;
+                margin: 0;
+                font-size: 24px;
+                font-weight: bold;
+                letter-spacing: 1px;
+            }
+
+        .pagination a {
+            padding: 8px 16px;
+            text-decoration: none;
+        }
+
+            .pagination a.active {
+                background-color: #4CAF50;
+                color: white;
+            }
+
+        .search-form {
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .input-group-text {
+            background-color: #e9ecef;
+            border-right: none;
+        }
+
+        .form-control {
+            border-left: none;
+            transition: border-color 0.3s ease;
+        }
+
+            .form-control:focus {
+                box-shadow: none;
+                border-color: #007bff;
+            }
+
+        .btn-primary {
+            padding: 8px 16px;
+            transition: transform 0.2s ease;
+        }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+            }
+    </style>
+}
+<br />
+<div class="container">
+    <div class="dashboard-header">
+        <h3>DANH SÁCH CÔNG TÁC</h3>
+    </div>
+
+    <!-- Thanh tìm kiếm và bộ lọc -->
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <div class="d-flex align-items-center">
+                <form asp-action="TimKiemCongTac" method="get" class="input-group" style="flex: 1; margin-right: 15px;">
+                    <input type="text" name="TuKhoa" class="form-control" placeholder="Nhập mục đích..." value="@ViewBag.SearchString" />
+                    <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+                </form>
+                <a class="btn btn-primary" asp-action="ThemCongTac">+ Thêm mới</a>
+            </div>
+            <p class="text-muted mt-2 mb-3">Tổng số công tác: @ViewBag.socongtac</p>
+        </div>
+
+        <div class="col-12">
+            <form asp-action="TimKiemCongTac" method="get" class="search-form">
+                <div class="row g-3 align-items-center">
+                    <!-- Nhóm Ngày bắt đầu -->
+                    <div class="col-md-5">
+                        <div class="input-group">
+                            <span class="input-group-text">Ngày bắt đầu</span>
+                            <input type="date" name="NgayBD"
+                                   class="form-control"
+                                   value="@ViewBag.NgayBD">
+                        </div>
+                    </div>
+
+                    <!-- Nhóm Ngày kết thúc -->
+                    <div class="col-md-5">
+                        <div class="input-group">
+                            <span class="input-group-text">Ngày kết thúc</span>
+                            <input type="date" name="NgayKT"
+                                   class="form-control"
+                                   value="@ViewBag.NgayKT">
+                        </div>
+                    </div>
+
+                    <!-- Nút tìm kiếm -->
+                    <div class="col-md-2">
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            <i class="bi bi-search me-2"></i>Tìm kiếm
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <!-- Hàng 2: Hai bộ lọc select -->
+        <div class="col-md-12">
+            <div class="row">
+                <!-- Bộ lọc trạng thái -->
+                <div class="col-md-6">
+                    <form asp-action="LocCongTacTheoTT" method="get">
+                        <label>Lọc theo trạng thái:</label>
+                        <select name="trangThaiFilter" class="form-control" onchange="this.form.submit()">
+                            <option value="">------- Lọc theo trạng thái -------</option>
+                            <option value="0" selected="@(ViewBag.TrangThaiFilter == 0)">Đã kết thúc</option>
+                            <option value="1" selected="@(ViewBag.TrangThaiFilter == 1)">Đang hoạt động</option>
+                        </select>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Thông tin kết quả -->
+            @if (!string.IsNullOrEmpty(ViewBag.tukhoa))
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm cho từ khóa: <strong class="text-primary">@ViewBag.tukhoa</strong> (Tìm thấy <strong class="text-primary">@ViewBag.TongSoCongTac</strong> công tác)</p>
+            }
+            @if (ViewBag.TrangThaiFilter != -1)
+            {
+                @if (ViewBag.TrangThaiFilter == 0)
+                {
+                    <p class="text-muted">Kết quả lọc theo trạng thái: <strong class="text-primary">Đã kết thúc</strong> (Tìm thấy <strong class="text-primary">@ViewBag.daketthuc</strong> công tác)</p>
+                }
+                @if (ViewBag.TrangThaiFilter == 1)
+                {
+                    <p class="text-muted">Kết quả lọc theo trạng thái: <strong class="text-primary">Đang hoạt động</strong> (Tìm thấy <strong class="text-primary">@ViewBag.dangcongtac</strong> công tác)</p>
+                }
+            }
+
+            @if (ViewBag.NgayBD != null)
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm theo ngày bắt đầu: <strong class="text-primary">@ViewBag.NgayBD</strong> (Tìm thấy <strong class="text-primary">@ViewBag.TongSoCongTac</strong> công tác)</p>
+            }
+            @if (ViewBag.NgayKT != null)
+            {
+                <p class="text-muted mt-2">Kết quả tìm kiếm theo ngày kết thúc: <strong class="text-primary">@ViewBag.NgayKT</strong> (Tìm thấy <strong class="text-primary">@ViewBag.TongSoCongTac</strong> công tác)</p>
+            }
+            <a asp-action="XemCongTac" class="text-muted mt-2 d-block text-danger">Tất cả công tác</a>
+        </div>
+
+        <!-- Bảng danh sách công tác -->
+        <table class="table">
+            <thead>
+                <tr style="text-align: center; align-items: center;">
+                    <th>Ngày bắt đầu</th>
+                    <th>Ngày kết thúc</th>
+                    <th>Địa điểm</th>
+                    <th>Mục đích</th>
+                    <th>Trạng thái</th>
+                    <th>Nhân viên</th>
+                    <th>Nhóm</th>
+                    <th></th> <!-- Cột hành động -->
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var ct in Model)
+                {
+                    <tr>
+                        <td>@(ct.NgayBd.HasValue ? ct.NgayBd.Value.ToDateTime(TimeOnly.MinValue).ToString("dd/MM/yyyy") : "N/A")</td>
+                        <td>@(ct.NgayKt.HasValue ? ct.NgayKt.Value.ToDateTime(TimeOnly.MinValue).ToString("dd/MM/yyyy") : "N/A")</td>
+                        <td>@(ct.DiaDiem ?? "N/A")</td>
+                        <td>@(ct.MucDich ?? "N/A")</td>
+                        @if (ct.TrangThai == 0)
+                        {
+                            <td>Đã kết thúc</td>
+                        }
+                        @if (ct.TrangThai == 1)
+                        {
+                            <td>Đang thực hiện</td>
+                        }
+                        <td>
+                            @if (ct.NhanViens.Any())
+                            {
+                                @string.Join(", ", ct.NhanViens.Select(nv => nv.HoTen))
+                            }
+                            else
+                            {
+                                @: Không có
+                            }
+                        </td>
+                        <td>
+                            @if (ct.Nhoms.Any())
+                            {
+                                @string.Join(", ", ct.Nhoms.Select(n => n.MoTa))
+                            }
+                            else
+                            {
+                                @: Không có
+                            }
+                        </td>
+                        <td>
+                            <a class="btn btn-outline-warning btn-sm" asp-action="SuaCongTac" asp-route-id="@ct.Id">Sửa</a>
+                            <a class="btn btn-outline-danger btn-sm" asp-action="XoaCongTac" asp-route-id="@ct.Id">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+<!-- Phân trang -->
+@{
+    var currentPage = ViewBag.CurrentPage ?? 1;
+    var totalPage = ViewBag.TotalPages ?? 1;
+    var trangThaiFilter = ViewBag.TrangThaiFilter;
+    var pageSize = ViewBag.PageSize ?? 10; // Thêm pageSize từ ViewBag
+}
+
+<a asp-action="TongQuan" asp-controller="Nguoidungs" class="btn btn-primary align-content-center" style="float: left;">Quay lại</a>
+<a href="#top" class="btn btn-success align-content-center" style="float: right;">Lên đầu trang</a>
+<div style="text-align: center; display: flex; justify-content: center; margin: 20px 0; gap: 10px;">
+    @if (currentPage > 1)
+    {
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("LocCongTacTheoTT", new { trangThaiFilter = trangThaiFilter, pageNumber = 1, pageSize = pageSize })">
+            <i class="bi bi-chevron-double-left"></i>
+        </a>
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("LocCongTacTheoTT", new { trangThaiFilter = trangThaiFilter, pageNumber = currentPage - 1, pageSize = pageSize })">
+            <i class="bi bi-caret-left-fill"></i>
+        </a>
+    }
+    @for (var i = Math.Max(1, currentPage - 1); i <= Math.Min(totalPage, currentPage + 1); i++)
+    {
+        <a style="color: #007bff; font-size: 18px; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: all 0.3s ease;
+                  @((i == currentPage) ? "font-weight: bold; color: #ffffff; background-color: #007bff;" : "")"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("LocCongTacTheoTT", new { trangThaiFilter = trangThaiFilter, pageNumber = i, pageSize = pageSize })" class="@((i == currentPage) ? "active" : "")">
+            @i
+        </a>
+    }
+    @* <span style="font-size: 16px; color: #333;">@currentPage / @totalPage</span> *@
+    @if (currentPage < totalPage)
+    {
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("LocCongTacTheoTT", new { trangThaiFilter = trangThaiFilter, pageNumber = currentPage + 1, pageSize = pageSize })">
+            <i class="bi bi-caret-right-fill"></i>
+        </a>
+        <a style="font-size: 18px; color: #007bff; text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: background-color 0.3s, color 0.3s;"
+           onmouseover="this.style.color='#0056b3'; this.style.backgroundColor='#f0f0f0'; this.style.transform='scale(1.1)';"
+           onmouseout="this.style.color='#007bff'; this.style.backgroundColor='transparent'; this.style.transform='scale(1)';"
+           href="@Url.Action("LocCongTacTheoTT", new { trangThaiFilter = trangThaiFilter, pageNumber = totalPage, pageSize = pageSize })">
+            <i class="bi bi-chevron-double-right"></i>
+        </a>
+    }
+</div>

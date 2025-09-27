@@ -1,0 +1,715 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DTH216021_NguyenLamDangMinh
+build_property.RootNamespace = DTH216021_NguyenLamDangMinh
+build_property.ProjectDir = D:\blockchain\DTH216021_NguyenLamDangMinh\DTH216021_NguyenLamDangMinh\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\blockchain\DTH216021_NguyenLamDangMinh\DTH216021_NguyenLamDangMinh
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/AddHopDong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xBZGRIb3BEb25nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/AddNguoiDung.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xBZGROZ3VvaUR1bmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/AddNhanVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xBZGROaGFuVmllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/BieuDo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xCaWV1RG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/BieuDoLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xCaWV1RG9MdW9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/BieuDoNghiPhep.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xCaWV1RG9OZ2hpUGhlcC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChamCongNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGFtQ29uZ05WLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietHDLD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0SERMRC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietHDLDCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0SERMRENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0S1RodW9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0S1RydS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0THVvbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0TlYuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ChiTietPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDaGlUaWV0UEMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/DoiMatKhau.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xEb2lNYXRLaGF1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/EditHopDong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xFZGl0SG9wRG9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/EditNguoiDung.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xFZGl0Tmd1b2lEdW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/EditNhanVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xFZGl0TmhhblZpZW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/KetQuaTinhLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xLZXRRdWFUaW5oTHVvbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LichSuLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMaWNoU3VMdW9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LichSuLuongTatCa.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMaWNoU3VMdW9uZ1RhdENhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocCongTacTheoTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NDb25nVGFjVGhlb1RULmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocCongTacTheoTTCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NDb25nVGFjVGhlb1RUQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocHDLDTheoTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NIRExEVGhlb1RULmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocHDLDTheoTTCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NIRExEVGhlb1RUQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocLuongTheoTTPBView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NMdW9uZ1RoZW9UVFBCVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNDTheoQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NORFRoZW9RdXllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNhanVienView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOaGFuVmllblZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNPTheoTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOUFRoZW9UVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNPTheoTTCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOUFRoZW9UVENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNVTheoBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOVlRoZW9CQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNVTheoCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOVlRoZW9DVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNVTheoPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOVlRoZW9QQi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/LocNVTheoTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2NOVlRoZW9UVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/NhapThongTinTinhLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xOaGFwVGhvbmdUaW5UaW5oTHVvbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/QuanLyNoiDungKhac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xRdWFuTHlOb2lEdW5nS2hhYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFCQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaCM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFDTS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaCongTac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFDb25nVGFjLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFDVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaDT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFEVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaGT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFHVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaHDLD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFIRExELmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFLVGh1b25nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFLVHJ1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaNhom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFOaG9tLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaNPCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFOUENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFOVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFQQi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFQQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaQT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFRVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFRdXllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaTD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFURC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaTenDN.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFUZW5ETi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaTG.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFURy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaThongTinCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFUaG9uZ1RpbkNhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/SuaTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xTdWFUVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtQkMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemCM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtQ00uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemCongTac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtQ29uZ1RhYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtQ1YuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemDT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtRFQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemGT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtR1QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemHDLD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtSERMRC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtS1RodW9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtS1RydS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemNghiPhep.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtTmdoaVBoZXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemNhom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtTmhvbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtTlYuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemNVBlockChain.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtTlZCbG9ja0NoYWluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtUEIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtUEMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemQT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtUVQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtUXV5ZW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemTD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtVEQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemTG.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtVEcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThemTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaGVtVFQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/ThongTinCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaG9uZ1RpbkNhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtQkMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemCM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtQ00uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemCongTac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtQ29uZ1RhYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemCongTacCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtQ29uZ1RhY0NhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtQ1YuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemDT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtRFQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemGT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtR1QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemHDLD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtSERMRC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemHDLDCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtSERMRENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtS1RodW9uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtS1RydS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemLichSu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTGljaFN1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemMGD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTUdELmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemMGDCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTUdEQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNguoiDung.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTmd1b2lEdW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNhanVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTmhhblZpZW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNhom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTmhvbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNhomCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTmhvbUNhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNP.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTlAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemNPCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtTlBDYU5oYW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtUEIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtUEMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemQT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtUVQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtUXV5ZW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemTatCaLichSu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtVGF0Q2FMaWNoU3UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemTD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtVEQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemTG.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtVEcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TimKiemTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW1LaWVtVFQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TinhLuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUaW5oTHVvbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/TongQuan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xUb25nUXVhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1CQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemCM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1DTS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemCongTac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1Db25nVGFjLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemCongTacCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1Db25nVGFjQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1DVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemDanhSachNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1EYW5oU2FjaE5WLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemDT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1EVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemGT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1HVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemHDLD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1IRExELmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemHDLDCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1IRExEQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1LVGh1b25nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1LVHJ1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemLaiChamCong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1MYWlDaGFtQ29uZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemLaiChamCongCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1MYWlDaGFtQ29uZ0NhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemLichSu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1MaWNoU3UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemMaGiaoDich.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1NYUdpYW9EaWNoLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemMaGiaoDichCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1NYUdpYW9EaWNoQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemNhom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1OaG9tLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemNhomCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1OaG9tQ2FOaGFuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemNP.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1OUC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemNPCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1OUENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1OVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1QQi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1QQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemQT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1RVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1RdXllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemTatCaChamCongView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1UYXRDYUNoYW1Db25nVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemTatCaLichSu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1UYXRDYUxpY2hTdS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemTD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1URC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemTG.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1URy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XemTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYZW1UVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaBC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FCQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaCM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FDTS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaCongTac.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FDb25nVGFjLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaCV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FDVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaDT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FEVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaGT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FHVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaKThuong.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FLVGh1b25nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaKTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FLVHJ1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaNhom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FOaG9tLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaNPCaNhan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FOUENhTmhhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaNV.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FOVi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaPB.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FQQi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaPC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FQQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaQT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FRVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FRdXllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaTD.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FURC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaTG.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FURy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Nguoidungs/XoaTT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lkdW5nc1xYb2FUVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/blockchain/DTH216021_NguyenLamDangMinh/DTH216021_NguyenLamDangMinh/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-142oj7q0z1
